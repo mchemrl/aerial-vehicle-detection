@@ -1,0 +1,33 @@
+'''command line entry point: uv run avd <command>.'''
+import argparse
+from pathlib import Path
+
+import yaml
+
+from avd.distance import focal_length_px
+from avd.frames import extract_all
+
+
+def main(argv: list[str] | None = None) -> None:
+    parser = argparse.ArgumentParser(prog='avd', description='aerial vehicle detection')
+    parser.add_argument('--config', type=Path, default=Path('configs/default.yaml'))
+    commands = parser.add_subparsers(dest='command', required=True)
+    commands.add_parser('extract', help='sample frames from the videos')
+    bands = commands.add_parser('bands', help='show box size limits of each distance band')
+    bands.add_argument('--width', type=int, default=3840)
+    bands.add_argument('--height', type=int, default=2160)
+    args = parser.parse_args(argv)
+
+    config = yaml.safe_load(args.config.read_text())
+    if args.command == 'extract':
+        try:
+            print(f'manifest: {extract_all(config)}')
+        except FileNotFoundError as error:
+            parser.exit(1, f'error: {error}\n')
+    elif args.command == 'bands':
+        dist = config['distance']
+        focal = focal_length_px(args.width, args.height, dist['hfov_deg'])
+        for low, high in dist['bands_m']:
+            far_px = focal * dist['car_length_m'] / high
+            near = f'{focal * dist["car_length_m"] / low:.1f}' if low else 'inf'
+            print(f'{low}-{high} m: car length {far_px:.1f} to {near} px')
