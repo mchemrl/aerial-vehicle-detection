@@ -3,7 +3,7 @@ from collections.abc import Iterator
 
 import numpy as np
 
-from avd.geometry import overlap
+from avd.geometry import covered, overlap
 
 EDGE_PX = 3
 
@@ -55,5 +55,18 @@ def merge(dets: list[dict], iou_thr: float, inside_thr: float) -> list[dict]:
                     det['cut'] and inside_fraction(det['xyxy'], other['xyxy']) > inside_thr):
                 break
         else:
+            kept.append(det)
+    return kept
+
+
+def drop_parts(dets: list[dict], contain_thr: float, score_margin: float) -> list[dict]:
+    '''removes boxes lying mostly inside a larger one, like a cab inside its truck.
+
+    the larger box must not score much lower, so a weak blob cannot swallow good boxes.
+    '''
+    kept: list[dict] = []
+    for det in sorted(dets, key=lambda d: -d['box'][2] * d['box'][3]):
+        if not any(big['score'] >= det['score'] - score_margin
+                   and covered(det['box'], big['box']) > contain_thr for big in kept):
             kept.append(det)
     return kept

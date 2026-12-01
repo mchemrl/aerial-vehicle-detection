@@ -22,14 +22,23 @@ def from_mask(mask: np.ndarray) -> list[float] | None:
     return [float(cx) + 0.5, float(cy) + 0.5, float(w) + 1, float(h) + 1, float(angle)]
 
 
-def overlap(a: list[float], b: list[float]) -> float:
-    '''iou of two rotated boxes.'''
+def intersection(a: list[float], b: list[float]) -> float:
+    '''shared area of two rotated boxes.'''
     reach = (max(a[2], a[3]) + max(b[2], b[3]))
     if abs(a[0] - b[0]) > reach or abs(a[1] - b[1]) > reach:
         return 0.0
-    inter, _ = cv2.intersectConvexConvex(corners(a), corners(b))
-    area_a, area_b = a[2] * a[3], b[2] * b[3]
-    return inter / (area_a + area_b - inter + 1e-9)
+    return cv2.intersectConvexConvex(corners(a), corners(b))[0]
+
+
+def overlap(a: list[float], b: list[float]) -> float:
+    '''iou of two rotated boxes.'''
+    inter = intersection(a, b)
+    return inter / (a[2] * a[3] + b[2] * b[3] - inter + 1e-9)
+
+
+def covered(a: list[float], b: list[float]) -> float:
+    '''share of box a that lies inside box b.'''
+    return intersection(a, b) / (a[2] * a[3] + 1e-9)
 
 
 def align(box: list[float], reference: list[float]) -> list[float]:

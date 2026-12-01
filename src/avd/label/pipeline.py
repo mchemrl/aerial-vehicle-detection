@@ -13,13 +13,8 @@ from avd.extract import sample_indices
 from avd.geometry import corners
 from avd.label import cvat
 from avd.label.sam import SamLabeler
-from avd.label.tiles import merge
+from avd.label.tiles import drop_parts, merge
 from avd.label.tracks import build_tracks, interpolate
-
-# settings that change the raw model output, so they invalidate the cache
-CACHE_KEYS = ['weights_repo', 'weights_file', 'imgsz', 'prompts', 'tile_sizes', 'overlap',
-              'cache_conf', 'max_box_frac']
-
 
 def read_manifest(path: Path) -> list[dict]:
     if not path.is_file():
@@ -46,20 +41,31 @@ def eval_keyframes(rows: list[dict], label_fps: float) -> tuple[list[dict], int]
 
 
 class Cache:
-    '''one json per frame, so a disconnected session continues where it stopped.'''
+    '''one json per frame and tile size, so a rerun only computes what is missing.'''
 
     def __init__(self, cfg: dict):
-        settings = json.dumps({k: cfg[k] for k in CACHE_KEYS}, sort_keys=True)
-        self.folder = Path(cfg['cache_dir']) / hashlib.sha1(settings.encode()).hexdigest()[:10]
+        self.tiles = list(cfg['tile_sizes'])
+        self.folders = {}
+        for tile in self.tiles:
+            # only settings that change the raw model output belong here
+            settings = {k: cfg[k] for k in ('weights_repo', 'weights_file', 'imgsz',
+                                            'prompts', 'overlap', 'cache_conf')}
+            # max_box_frac is fixed here to keep caches of the first version valid
+            settings |= {'tile_sizes': [tile], 'max_box_frac': 0.25}
+            key = hashlib.sha1(json.dumps(settings, sort_keys=True).encode()).hexdigest()
+            self.folders[tile] = Path(cfg['cache_dir']) / key[:10]
 
-    def path(self, row: dict) -> Path:
-        return self.folder / Path(row['path']).with_suffix('.json')
+    def path(self, row: dict, tile: int) -> Path:
+        return self.folders[tile] / Path(row['path']).with_suffix('.json')
 
-    def load(self, row: dict) -> list[dict]:
-        return json.loads(self.path(row).read_text())
+    def missing(self, row: dict) -> list[int]:
+        return [t for t in self.tiles if not self.path(row, t).is_file()]
 
-    def store(self, row: dict, dets: list[dict]) -> None:
-        path = self.path(row)
+    def load(self, row: dict) -> dict[int, list[dict]]:
+        return {t: json.loads(self.path(row, t).read_text()) for t in self.tiles}
+
+    def store(self, row: dict, tile: int, dets: list[dict]) -> None:
+        path = self.path(row, tile)
         path.parent.mkdir(parents=True, exist_ok=True)
         temp = path.with_suffix('.tmp')
         temp.write_text(json.dumps(dets))
@@ -74,26 +80,34 @@ def read_image(path: Path) -> np.ndarray:
 
 
 def run_model(rows: list[dict], frames_dir: Path, cache: Cache, make_labeler) -> None:
-    todo = [row for row in rows if not cache.path(row).is_file()]
+    todo = [row for row in rows if cache.missing(row)]
     print(f'{len(rows)} frames to label, {len(rows) - len(todo)} already cached', flush=True)
     if not todo:
         return
     labeler = make_labeler()
     start = time.time()
     for n, row in enumerate(todo, 1):
-        dets = labeler.detect(read_image(frames_dir / row['path']))
-        cache.store(row, dets)
+        image = read_image(frames_dir / row['path'])
+        for tile in cache.missing(row):
+            cache.store(row, tile, labeler.detect(image, tile))
         per_frame = (time.time() - start) / n
-        print(f'[{n}/{len(todo)}] {row["path"]}: {len(dets)} raw detections, '
+        print(f'[{n}/{len(todo)}] {row["path"]}: '
               f'{per_frame:.1f} s/frame, {per_frame * (len(todo) - n) / 60:.0f} min left',
               flush=True)
 
 
-def final_boxes(dets: list[dict], cfg: dict) -> list[dict]:
-    '''threshold, size filter and tile merging of cached detections.'''
-    dets = [d for d in dets
-            if d['score'] >= cfg['conf'] and d['box'][2] >= cfg['min_box_px']]
-    return merge(dets, cfg['merge_iou'], cfg['cut_inside'])
+def final_boxes(passes: dict[int, list[dict]], row: dict, cfg: dict) -> list[dict]:
+    '''threshold, size filters and merging of the cached detections of one frame.'''
+    max_side = cfg['max_box_frac'] * max(row['width'], row['height'])
+    finest = min(passes)
+    dets = []
+    for tile, found in passes.items():
+        # larger tiles are only there for large vehicles, small ones come from the finest
+        min_side = cfg['min_box_px'] if tile == finest else cfg['coarse_min_px']
+        dets += [d for d in found
+                 if d['score'] >= cfg['conf'] and min_side <= d['box'][2] <= max_side]
+    dets = merge(dets, cfg['merge_iou'], cfg['cut_inside'])
+    return drop_parts(dets, cfg['contain'], cfg['contain_score_margin'])
 
 
 def frame_record(row: dict, boxes: list[dict]) -> dict:
@@ -112,7 +126,7 @@ def export_train(rows: list[dict], frames_dir: Path, cache: Cache, cfg: dict) ->
     records = []
     for row in rows:
         boxes = [{'box': d['box'], 'score': d['score']}
-                 for d in final_boxes(cache.load(row), cfg)]
+                 for d in final_boxes(cache.load(row), row, cfg)]
         records.append(frame_record(row, boxes))
     write_json(out_dir / 'train_val.json', cfg, records)
     cvat_dir.mkdir(parents=True, exist_ok=True)
@@ -133,7 +147,7 @@ def export_eval(clips: dict, cache: Cache, cfg: dict) -> None:
     out_dir = Path(cfg['out_dir'])
     records = []
     for clip, (rows, keyframes, n_frames) in clips.items():
-        dets = [(row['frame'], final_boxes(cache.load(row), cfg)) for row in keyframes]
+        dets = [(row['frame'], final_boxes(cache.load(row), row, cfg)) for row in keyframes]
         tracks = build_tracks(dets, n_frames, cfg['tracking'], cfg['keyframes'])
         dense = interpolate(tracks, n_frames)
         records += [frame_record(row, dense[row['frame']]) for row in rows]
@@ -163,7 +177,7 @@ def preview(rows: list[dict], limit: int, frames_dir: Path, cache: Cache, cfg: d
     folder = Path(cfg['preview_dir'])
     folder.mkdir(parents=True, exist_ok=True)
     for row in picked:
-        boxes = final_boxes(cache.load(row), cfg)
+        boxes = final_boxes(cache.load(row), row, cfg)
         image = draw(read_image(frames_dir / row['path']), boxes)
         cv2.imwrite(str(folder / Path(row['path']).name), image)
         print(f'{row["path"]}: {len(boxes)} boxes at conf {cfg["conf"]}')

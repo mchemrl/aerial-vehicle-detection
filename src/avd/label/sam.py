@@ -40,25 +40,25 @@ class SamLabeler:
         masks = result.masks.data.cpu().numpy() > 0.5
         return list(zip(boxes, scores, masks))
 
-    def detect(self, image: np.ndarray) -> list[dict]:
-        '''all detections of one frame above cache_conf, not merged yet.'''
+    def detect(self, image: np.ndarray, tile: int) -> list[dict]:
+        '''detections of one tiling pass above cache_conf, not filtered or merged yet.'''
         height, width = image.shape[:2]
-        max_side = self.cfg['max_box_frac'] * max(width, height)
+        # never larger than the frame, so a big tile size means one full frame pass
+        tile = min(tile, max(width, height))
         dets = []
-        for tile in self.cfg['tile_sizes']:
-            for crop, x, y in iter_tiles(image, tile, self.cfg['overlap']):
-                for xyxy, score, mask in self.predict_tile(crop):
-                    box = from_mask(mask)
-                    if box is None or box[2] > max_side:
-                        continue
-                    box[0] += x
-                    box[1] += y
-                    # drop detections that sit on the padding
-                    if not (0 <= box[0] < width and 0 <= box[1] < height):
-                        continue
-                    xyxy_frame = [float(v) + o for v, o in zip(xyxy, (x, y, x, y))]
-                    dets.append({'box': [round(v, 2) for v in box],
-                                 'xyxy': [round(v, 2) for v in xyxy_frame],
-                                 'score': round(float(score), 4),
-                                 'cut': is_cut(xyxy, x, y, tile, width, height)})
+        for crop, x, y in iter_tiles(image, tile, self.cfg['overlap']):
+            for xyxy, score, mask in self.predict_tile(crop):
+                box = from_mask(mask)
+                if box is None:
+                    continue
+                box[0] += x
+                box[1] += y
+                # drop detections that sit on the padding
+                if not (0 <= box[0] < width and 0 <= box[1] < height):
+                    continue
+                xyxy_frame = [float(v) + o for v, o in zip(xyxy, (x, y, x, y))]
+                dets.append({'box': [round(v, 2) for v in box],
+                             'xyxy': [round(v, 2) for v in xyxy_frame],
+                             'score': round(float(score), 4),
+                             'cut': is_cut(xyxy, x, y, tile, width, height)})
         return dets
