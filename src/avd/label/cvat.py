@@ -13,6 +13,15 @@ def box_attributes(box: list[float]) -> dict[str, str]:
     return {k: f'{v:.2f}' for k, v in values.items()} | {'occluded': '0', 'z_order': '0'}
 
 
+def read_box(node: ET.Element) -> list[float]:
+    '''inverse of box_attributes: a cvat <box> as [cx, cy, length, width, angle].'''
+    x1, y1, x2, y2 = (float(node.get(k)) for k in ('xtl', 'ytl', 'xbr', 'ybr'))
+    w, h, rot = x2 - x1, y2 - y1, float(node.get('rotation', 0))
+    if w < h:
+        w, h, rot = h, w, rot + 90
+    return [(x1 + x2) / 2, (y1 + y2) / 2, w, h, (rot + 90) % 180 - 90]
+
+
 def new_root() -> ET.Element:
     root = ET.Element('annotations')
     ET.SubElement(root, 'version').text = '1.1'

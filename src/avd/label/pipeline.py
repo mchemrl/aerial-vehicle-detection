@@ -16,6 +16,22 @@ from avd.label.sam import SamLabeler
 from avd.label.tiles import drop_parts, merge
 from avd.label.tracks import build_tracks, interpolate
 
+# settings: these, overridden by the `label` block of configs/default.yaml
+DEFAULTS = {
+    'imgsz': 1008,                 # sam 3.1 input size
+    'tile_sizes': [640, 3840],     # fine tiles for small vehicles, one full-frame pass for large ones
+    'overlap': 0.2,                # of neighbouring tiles
+    'max_box_frac': 0.5,           # longest box, as a share of the frame's long side
+    'min_box_px': 10,              # shortest box from the fine tiles
+    'coarse_min_px': 150,          # shortest box taken from the larger tiles
+    'merge_iou': 0.5,              # rotated nms between passes and tiles
+    'cut_inside': 0.7,             # a box cut by a tile edge is dropped when this much of it is inside a whole box
+    'contain': 0.65,               # a box this much inside a larger one is dropped (a cab inside its truck)
+    'contain_score_margin': 0.1,   # ...unless the larger box scores this much lower
+    'tracking': {'max_gap': 3, 'min_hits': 2, 'gate': 1.5, 'max_size_ratio': 2.0},
+    'keyframes': {'tolerance_px': 4.0, 'max_gap_frames': 30},
+}
+
 def read_manifest(path: Path) -> list[dict]:
     if not path.is_file():
         raise FileNotFoundError(f'{path} not found, run `avd extract` first')
@@ -182,7 +198,7 @@ def preview(rows: list[dict], limit: int, frames_dir: Path, cache: Cache, cfg: d
 
 def label_all(config: dict, limit: int | None = None, overwrite: bool = False,
               weights: Path | None = None, device: str = '0') -> None:
-    cfg = config['label']
+    cfg = DEFAULTS | config['label']
     if cfg['conf'] < cfg['cache_conf']:
         raise ValueError('label.conf must not be lower than label.cache_conf')
     result = Path(cfg['out_dir']) / 'train_val.json'
