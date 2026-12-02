@@ -1,0 +1,1118 @@
+<?xml version='1.0' encoding='utf-8'?>
+<annotations>
+  <version>1.1</version>
+  <image id="0" name="val_000000.jpg" width="3840" height="2160">
+    <box xtl="2382.00" ytl="1358.00" xbr="2607.00" ybr="1580.00" rotation="0.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1996.50" ytl="828.74" xbr="2205.52" ybr="946.28" rotation="87.36" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="2082.35" ytl="748.44" xbr="2138.57" ybr="785.22" rotation="276.34" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1376.00" ytl="1078.00" xbr="1411.00" ybr="1103.00" rotation="270.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1957.00" ytl="605.00" xbr="1979.00" ybr="627.00" rotation="270.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1847.16" ytl="646.38" xbr="1868.82" ybr="667.26" rotation="85.91" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1951.42" ytl="564.47" xbr="1969.18" ybr="580.33" rotation="71.57" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1971.00" ytl="568.00" xbr="1989.00" ybr="582.00" rotation="270.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1746.50" ytl="773.50" xbr="1768.50" ybr="784.50" rotation="270.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1914.50" ytl="561.50" xbr="1932.50" ybr="574.50" rotation="270.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1921.50" ytl="555.50" xbr="1936.50" ybr="565.50" rotation="270.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1904.00" ytl="553.00" xbr="1918.00" ybr="563.00" rotation="270.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1962.50" ytl="572.50" xbr="1977.50" ybr="580.50" rotation="270.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1952.50" ytl="551.50" xbr="1963.50" ybr="561.50" rotation="270.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1856.00" ytl="628.00" xbr="1867.00" ybr="635.00" rotation="270.00" occluded="0" z_order="0" label="vehicle" source="file" />
+  </image>
+  <image id="1" name="val_000015.jpg" width="3840" height="2160">
+    <box xtl="2649.00" ytl="1853.00" xbr="3041.00" ybr="2160.00" rotation="0.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1970.03" ytl="838.66" xbr="2267.05" ybr="970.40" rotation="85.91" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1418.54" ytl="1038.64" xbr="1450.22" ybr="1063.57" rotation="274.40" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1956.50" ytl="605.50" xbr="1979.50" ybr="627.50" rotation="270.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1851.50" ytl="640.50" xbr="1872.50" ybr="660.50" rotation="270.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1950.50" ytl="565.50" xbr="1968.50" ybr="580.50" rotation="270.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1971.00" ytl="568.00" xbr="1988.00" ybr="581.00" rotation="270.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1762.00" ytl="756.00" xbr="1780.00" ybr="768.00" rotation="270.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1913.50" ytl="561.50" xbr="1929.50" ybr="572.50" rotation="270.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1962.33" ytl="570.37" xbr="1977.19" ybr="580.99" rotation="278.13" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1924.50" ytl="553.50" xbr="1937.50" ybr="565.50" rotation="270.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1950.50" ytl="551.50" xbr="1964.50" ybr="562.50" rotation="270.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1907.50" ytl="552.50" xbr="1920.50" ybr="562.50" rotation="270.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1979.00" ytl="603.00" xbr="1996.00" ybr="609.00" rotation="0.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1857.00" ytl="625.00" xbr="1868.00" ybr="632.00" rotation="270.00" occluded="0" z_order="0" label="vehicle" source="file" />
+  </image>
+  <image id="2" name="val_000030.jpg" width="3840" height="2160">
+    <box xtl="2029.90" ytl="930.20" xbr="2266.02" ybr="1092.73" rotation="270.56" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="2104.00" ytl="837.00" xbr="2167.00" ybr="894.00" rotation="0.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="2097.27" ytl="772.05" xbr="2165.67" ybr="813.12" rotation="274.97" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1455.85" ytl="1005.81" xbr="1485.60" ybr="1029.27" rotation="81.03" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1956.00" ytl="605.00" xbr="1980.00" ybr="629.00" rotation="270.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1855.83" ytl="636.01" xbr="1875.62" ybr="655.65" rotation="355.60" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1952.03" ytl="564.14" xbr="1970.09" ybr="580.44" rotation="78.69" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1971.00" ytl="567.00" xbr="1989.00" ybr="581.00" rotation="270.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1913.60" ytl="559.59" xbr="1930.22" ybr="572.63" rotation="84.29" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1774.50" ytl="741.50" xbr="1791.50" ybr="753.50" rotation="270.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1927.50" ytl="552.50" xbr="1942.50" ybr="564.50" rotation="270.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1952.00" ytl="550.00" xbr="1965.00" ybr="561.00" rotation="270.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1912.01" ytl="549.77" xbr="1924.09" ybr="561.52" rotation="341.57" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1936.00" ytl="549.00" xbr="1949.00" ybr="558.00" rotation="270.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1981.00" ytl="603.00" xbr="1997.00" ybr="610.00" rotation="0.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1858.50" ytl="622.50" xbr="1869.50" ybr="630.50" rotation="270.00" occluded="0" z_order="0" label="vehicle" source="file" />
+  </image>
+  <image id="3" name="val_000045.jpg" width="3840" height="2160">
+    <box xtl="2038.37" ytl="995.08" xbr="2326.35" ybr="1185.49" rotation="88.83" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="2128.00" ytl="874.00" xbr="2203.00" ybr="947.00" rotation="270.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1491.00" ytl="977.03" xbr="1520.10" ybr="998.52" rotation="73.61" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1956.50" ytl="606.50" xbr="1982.50" ybr="629.50" rotation="270.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1860.00" ytl="632.00" xbr="1879.00" ybr="651.00" rotation="270.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1954.00" ytl="565.00" xbr="1971.00" ybr="581.00" rotation="0.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1972.00" ytl="568.00" xbr="1989.00" ybr="581.00" rotation="270.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1912.50" ytl="558.50" xbr="1928.50" ybr="571.50" rotation="270.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1784.50" ytl="729.50" xbr="1802.50" ybr="740.50" rotation="270.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1931.50" ytl="553.50" xbr="1946.50" ybr="565.50" rotation="270.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1951.50" ytl="549.50" xbr="1965.50" ybr="560.50" rotation="270.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1981.00" ytl="604.00" xbr="1998.00" ybr="612.00" rotation="0.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1916.00" ytl="550.00" xbr="1926.00" ybr="559.00" rotation="0.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1860.00" ytl="621.00" xbr="1871.00" ybr="628.00" rotation="270.00" occluded="0" z_order="0" label="vehicle" source="file" />
+  </image>
+  <image id="4" name="val_000060.jpg" width="3840" height="2160">
+    <box xtl="2052.00" ytl="1079.00" xbr="2409.00" ybr="1316.00" rotation="270.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="2153.39" ytl="924.44" xbr="2251.41" ybr="1007.99" rotation="88.18" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1510.28" ytl="938.68" xbr="1558.03" ybr="963.58" rotation="88.49" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1958.00" ytl="608.00" xbr="1985.00" ybr="631.00" rotation="270.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1865.00" ytl="629.00" xbr="1883.00" ybr="647.00" rotation="270.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1952.50" ytl="564.50" xbr="1971.50" ybr="580.50" rotation="270.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1973.00" ytl="568.00" xbr="1990.00" ybr="581.00" rotation="270.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1982.00" ytl="604.00" xbr="2000.00" ybr="615.00" rotation="0.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1912.00" ytl="559.00" xbr="1927.00" ybr="572.00" rotation="270.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1933.50" ytl="555.50" xbr="1949.50" ybr="566.50" rotation="270.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1795.00" ytl="719.00" xbr="1812.00" ybr="728.00" rotation="270.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1952.00" ytl="550.00" xbr="1965.00" ybr="561.00" rotation="270.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1921.00" ytl="551.00" xbr="1931.00" ybr="561.00" rotation="270.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1936.00" ytl="547.00" xbr="1947.00" ybr="556.00" rotation="0.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1966.50" ytl="571.50" xbr="1977.50" ybr="579.50" rotation="270.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1862.00" ytl="619.00" xbr="1872.00" ybr="627.00" rotation="270.00" occluded="0" z_order="0" label="vehicle" source="file" />
+  </image>
+  <image id="5" name="val_000075.jpg" width="3840" height="2160">
+    <box xtl="2065.00" ytl="1206.00" xbr="2545.00" ybr="1524.00" rotation="270.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="2191.26" ytl="983.24" xbr="2308.48" ybr="1086.36" rotation="270.83" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="2124.00" ytl="826.00" xbr="2202.00" ybr="852.00" rotation="270.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1536.11" ytl="913.80" xbr="1581.15" ybr="939.66" rotation="88.53" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1956.50" ytl="607.50" xbr="1987.50" ybr="631.50" rotation="270.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1869.50" ytl="624.50" xbr="1887.50" ybr="641.50" rotation="270.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1955.00" ytl="566.00" xbr="1971.00" ybr="582.00" rotation="270.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1912.00" ytl="557.00" xbr="1927.00" ybr="572.00" rotation="270.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1973.00" ytl="568.00" xbr="1990.00" ybr="581.00" rotation="270.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1984.00" ytl="604.00" xbr="2002.00" ybr="616.00" rotation="0.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1936.50" ytl="555.50" xbr="1950.50" ybr="568.50" rotation="270.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1805.00" ytl="709.00" xbr="1821.00" ybr="719.00" rotation="270.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1952.50" ytl="549.50" xbr="1964.50" ybr="560.50" rotation="270.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1923.50" ytl="553.50" xbr="1936.50" ybr="563.50" rotation="270.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1937.00" ytl="547.00" xbr="1947.00" ybr="556.00" rotation="0.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1863.50" ytl="618.50" xbr="1873.50" ybr="625.50" rotation="270.00" occluded="0" z_order="0" label="vehicle" source="file" />
+  </image>
+  <image id="6" name="val_000090.jpg" width="3840" height="2160">
+    <box xtl="2045.74" ytl="1437.36" xbr="2820.60" ybr="1850.97" rotation="79.72" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="2245.08" ytl="1067.08" xbr="2390.02" ybr="1190.60" rotation="271.89" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1958.00" ytl="608.00" xbr="1990.00" ybr="632.00" rotation="270.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1568.33" ytl="907.54" xbr="1592.37" ybr="925.27" rotation="75.96" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1984.00" ytl="603.00" xbr="2004.00" ybr="617.00" rotation="0.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1875.00" ytl="621.00" xbr="1891.00" ybr="637.00" rotation="270.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1956.00" ytl="566.00" xbr="1972.00" ybr="582.00" rotation="270.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1972.00" ytl="566.00" xbr="1989.00" ybr="581.00" rotation="270.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1924.00" ytl="554.00" xbr="1941.00" ybr="565.00" rotation="270.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1940.00" ytl="555.00" xbr="1953.00" ybr="568.00" rotation="270.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1911.00" ytl="558.00" xbr="1925.00" ybr="570.00" rotation="270.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1811.95" ytl="699.11" xbr="1827.85" ybr="708.93" rotation="78.69" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1953.00" ytl="548.00" xbr="1965.00" ybr="560.00" rotation="270.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1865.00" ytl="618.00" xbr="1875.00" ybr="624.00" rotation="270.00" occluded="0" z_order="0" label="vehicle" source="file" />
+  </image>
+  <image id="7" name="val_000105.jpg" width="3840" height="2160">
+    <box xtl="2308.22" ytl="1580.30" xbr="3022.08" ybr="2160.28" rotation="0.27" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="2318.50" ytl="1191.50" xbr="2508.50" ybr="1350.50" rotation="270.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1959.50" ytl="608.50" xbr="1993.50" ybr="633.50" rotation="270.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1590.11" ytl="887.08" xbr="1612.32" ybr="908.87" rotation="81.87" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1957.00" ytl="567.00" xbr="1974.00" ybr="583.00" rotation="0.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1880.00" ytl="618.00" xbr="1896.00" ybr="634.00" rotation="270.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1989.00" ytl="604.00" xbr="2006.00" ybr="619.00" rotation="0.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1975.00" ytl="567.00" xbr="1991.00" ybr="582.00" rotation="0.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1907.45" ytl="556.25" xbr="1923.95" ybr="568.95" rotation="71.57" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1943.00" ytl="556.00" xbr="1956.00" ybr="569.00" rotation="270.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1955.00" ytl="548.00" xbr="1967.00" ybr="560.00" rotation="270.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1820.00" ytl="692.00" xbr="1835.00" ybr="701.00" rotation="270.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1931.00" ytl="552.00" xbr="1943.00" ybr="562.00" rotation="270.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1868.00" ytl="616.00" xbr="1878.00" ybr="622.00" rotation="270.00" occluded="0" z_order="0" label="vehicle" source="file" />
+  </image>
+  <image id="8" name="val_000120.jpg" width="3840" height="2160">
+    <box xtl="2434.50" ytl="1387.50" xbr="2705.50" ybr="1611.50" rotation="270.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1960.50" ytl="609.50" xbr="1995.50" ybr="635.50" rotation="270.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1606.74" ytl="871.27" xbr="1626.38" ybr="890.31" rotation="78.69" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1989.00" ytl="604.00" xbr="2008.00" ybr="621.00" rotation="0.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1975.00" ytl="566.00" xbr="1993.00" ybr="582.00" rotation="0.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1956.00" ytl="567.00" xbr="1973.00" ybr="583.00" rotation="0.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1884.00" ytl="615.00" xbr="1899.00" ybr="630.00" rotation="270.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1907.50" ytl="555.50" xbr="1921.50" ybr="568.50" rotation="270.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1945.00" ytl="556.00" xbr="1958.00" ybr="569.00" rotation="270.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1934.00" ytl="553.00" xbr="1948.00" ybr="565.00" rotation="270.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1955.00" ytl="547.00" xbr="1968.00" ybr="558.00" rotation="0.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1827.50" ytl="686.50" xbr="1840.50" ybr="694.50" rotation="270.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1871.00" ytl="549.00" xbr="1881.00" ybr="556.00" rotation="0.00" occluded="0" z_order="0" label="vehicle" source="file" />
+  </image>
+  <image id="9" name="val_000135.jpg" width="3840" height="2160">
+    <box xtl="2594.11" ytl="1794.97" xbr="3113.05" ybr="2109.47" rotation="71.68" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1960.50" ytl="610.50" xbr="1998.50" ybr="635.50" rotation="270.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1992.00" ytl="604.00" xbr="2011.00" ybr="623.00" rotation="270.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1620.28" ytl="856.32" xbr="1641.07" ybr="873.51" rotation="77.01" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1976.00" ytl="566.00" xbr="1993.00" ybr="582.00" rotation="0.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1887.50" ytl="611.50" xbr="1903.50" ybr="626.50" rotation="270.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1958.50" ytl="566.50" xbr="1974.50" ybr="581.50" rotation="270.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1906.16" ytl="554.80" xbr="1922.12" ybr="566.81" rotation="80.54" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1936.50" ytl="552.50" xbr="1952.50" ybr="563.50" rotation="270.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1948.50" ytl="557.50" xbr="1962.50" ybr="568.50" rotation="270.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1957.00" ytl="547.00" xbr="1969.00" ybr="559.00" rotation="270.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1833.50" ytl="679.50" xbr="1846.50" ybr="687.50" rotation="270.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1873.00" ytl="611.00" xbr="1883.00" ybr="617.00" rotation="270.00" occluded="0" z_order="0" label="vehicle" source="file" />
+  </image>
+  <image id="10" name="val_000150.jpg" width="3840" height="2160">
+    <box xtl="1963.00" ytl="614.00" xbr="2000.00" ybr="639.00" rotation="270.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1992.00" ytl="606.00" xbr="2016.00" ybr="626.00" rotation="270.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1636.23" ytl="843.00" xbr="1654.11" ybr="860.73" rotation="81.25" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1978.00" ytl="568.00" xbr="1993.00" ybr="583.00" rotation="270.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1906.50" ytl="553.50" xbr="1921.50" ybr="567.50" rotation="270.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1892.00" ytl="610.00" xbr="1906.00" ybr="624.00" rotation="270.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1961.00" ytl="569.00" xbr="1975.00" ybr="583.00" rotation="270.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1940.50" ytl="555.50" xbr="1954.50" ybr="566.50" rotation="270.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1951.50" ytl="559.50" xbr="1965.50" ybr="570.50" rotation="270.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1957.00" ytl="548.00" xbr="1969.00" ybr="560.00" rotation="270.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1838.00" ytl="673.00" xbr="1852.00" ybr="681.00" rotation="270.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1960.50" ytl="604.50" xbr="1971.50" ybr="614.50" rotation="270.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1837.00" ytl="543.00" xbr="1849.00" ybr="552.00" rotation="0.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1941.00" ytl="547.00" xbr="1951.00" ybr="556.00" rotation="0.00" occluded="0" z_order="0" label="vehicle" source="file" />
+  </image>
+  <image id="11" name="val_000165.jpg" width="3840" height="2160">
+    <box xtl="1965.40" ytl="615.66" xbr="2002.14" ybr="642.68" rotation="86.99" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1993.00" ytl="608.00" xbr="2019.00" ybr="628.00" rotation="270.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1650.00" ytl="829.00" xbr="1667.00" ybr="846.00" rotation="270.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1978.99" ytl="567.26" xbr="1995.93" ybr="583.22" rotation="9.46" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1963.00" ytl="604.00" xbr="1981.00" ybr="616.00" rotation="0.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1905.00" ytl="554.00" xbr="1920.00" ybr="568.00" rotation="0.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1895.00" ytl="607.00" xbr="1909.00" ybr="621.00" rotation="270.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1962.00" ytl="569.00" xbr="1976.00" ybr="583.00" rotation="270.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1956.50" ytl="549.50" xbr="1971.50" ybr="561.50" rotation="270.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1953.22" ytl="559.00" xbr="1966.88" ybr="571.70" rotation="288.43" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1943.00" ytl="557.00" xbr="1958.00" ybr="568.00" rotation="270.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1941.50" ytl="547.50" xbr="1952.50" ybr="557.50" rotation="270.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1844.00" ytl="670.00" xbr="1856.00" ybr="676.00" rotation="270.00" occluded="0" z_order="0" label="vehicle" source="file" />
+  </image>
+  <image id="12" name="val_000180.jpg" width="3840" height="2160">
+    <box xtl="2307.62" ytl="1057.14" xbr="2464.80" ybr="1155.24" rotation="281.80" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1971.00" ytl="607.00" xbr="2017.00" ybr="640.00" rotation="0.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1967.00" ytl="616.00" xbr="2005.00" ybr="646.00" rotation="270.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1996.50" ytl="605.50" xbr="2021.50" ybr="625.50" rotation="270.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1663.39" ytl="815.17" xbr="1681.45" ybr="832.07" rotation="348.69" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1961.00" ytl="566.00" xbr="1978.00" ybr="583.00" rotation="270.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1954.00" ytl="551.00" xbr="1973.00" ybr="564.00" rotation="270.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1963.00" ytl="604.00" xbr="1981.00" ybr="617.00" rotation="0.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1981.00" ytl="568.00" xbr="1996.00" ybr="582.00" rotation="0.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1898.00" ytl="604.00" xbr="1912.00" ybr="618.00" rotation="270.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1904.00" ytl="554.00" xbr="1918.00" ybr="568.00" rotation="270.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1945.50" ytl="557.50" xbr="1959.50" ybr="568.50" rotation="270.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1914.00" ytl="556.00" xbr="1925.00" ybr="566.00" rotation="0.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1847.00" ytl="663.00" xbr="1860.00" ybr="670.00" rotation="270.00" occluded="0" z_order="0" label="vehicle" source="file" />
+  </image>
+  <image id="13" name="val_000195.jpg" width="3840" height="2160">
+    <box xtl="2356.01" ytl="1125.71" xbr="2538.41" ybr="1247.59" rotation="282.88" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1967.00" ytl="618.00" xbr="2006.00" ybr="647.00" rotation="270.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1995.50" ytl="606.50" xbr="2024.50" ybr="628.50" rotation="270.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1953.00" ytl="549.00" xbr="1972.00" ybr="566.00" rotation="270.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1964.00" ytl="604.00" xbr="1983.00" ybr="619.00" rotation="0.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1677.00" ytl="804.00" xbr="1694.00" ybr="820.00" rotation="0.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1961.00" ytl="568.00" xbr="1979.00" ybr="583.00" rotation="0.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1983.00" ytl="568.00" xbr="2001.00" ybr="582.00" rotation="0.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1901.00" ytl="601.00" xbr="1915.00" ybr="614.00" rotation="0.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1910.79" ytl="553.24" xbr="1924.63" ybr="565.40" rotation="75.96" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1902.00" ytl="554.00" xbr="1916.00" ybr="566.00" rotation="270.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1940.00" ytl="548.00" xbr="1953.00" ybr="560.00" rotation="0.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="2009.50" ytl="628.50" xbr="2023.50" ybr="639.50" rotation="270.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1996.00" ytl="631.00" xbr="2008.00" ybr="639.00" rotation="270.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1852.50" ytl="658.50" xbr="1864.50" ybr="665.50" rotation="270.00" occluded="0" z_order="0" label="vehicle" source="file" />
+  </image>
+  <image id="14" name="val_000210.jpg" width="3840" height="2160">
+    <box xtl="2419.03" ytl="1215.37" xbr="2643.71" ybr="1353.93" rotation="280.56" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="602.72" ytl="1905.14" xbr="708.73" ybr="1990.88" rotation="307.27" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1967.50" ytl="618.50" xbr="2007.50" ybr="647.50" rotation="270.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1998.00" ytl="606.00" xbr="2027.00" ybr="629.00" rotation="270.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1965.00" ytl="603.00" xbr="1985.00" ybr="619.00" rotation="0.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1690.24" ytl="792.38" xbr="1707.49" ybr="807.52" rotation="352.87" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1984.00" ytl="568.00" xbr="2004.00" ybr="581.00" rotation="0.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1963.09" ytl="565.90" xbr="1979.47" ybr="580.54" rotation="7.13" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1997.00" ytl="631.00" xbr="2013.00" ybr="643.00" rotation="270.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1900.00" ytl="552.00" xbr="1914.00" ybr="565.00" rotation="0.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1842.00" ytl="542.00" xbr="1858.00" ybr="553.00" rotation="0.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1905.00" ytl="597.00" xbr="1918.00" ybr="610.00" rotation="270.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1941.00" ytl="547.00" xbr="1954.00" ybr="559.00" rotation="0.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1951.17" ytl="556.20" xbr="1964.23" ybr="568.08" rotation="290.56" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1960.00" ytl="548.00" xbr="1972.00" ybr="559.00" rotation="0.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1960.00" ytl="558.00" xbr="1973.00" ybr="568.00" rotation="0.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1917.00" ytl="553.00" xbr="1928.00" ybr="564.00" rotation="270.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1856.50" ytl="651.50" xbr="1868.50" ybr="658.50" rotation="270.00" occluded="0" z_order="0" label="vehicle" source="file" />
+  </image>
+  <image id="15" name="val_000225.jpg" width="3840" height="2160">
+    <box xtl="2506.27" ytl="1342.31" xbr="2791.51" ybr="1517.04" rotation="280.20" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="942.37" ytl="1539.85" xbr="1030.07" ybr="1606.04" rotation="273.65" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1967.92" ytl="619.67" xbr="2008.50" ybr="648.73" rotation="272.49" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1999.50" ytl="607.50" xbr="2030.50" ybr="629.50" rotation="270.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1966.00" ytl="601.00" xbr="1986.00" ybr="620.00" rotation="0.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1999.50" ytl="630.50" xbr="2015.50" ybr="645.50" rotation="270.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1702.00" ytl="781.00" xbr="1718.00" ybr="796.00" rotation="0.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1964.00" ytl="565.00" xbr="1980.00" ybr="579.00" rotation="0.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1898.00" ytl="550.00" xbr="1913.00" ybr="564.00" rotation="0.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1959.00" ytl="545.00" xbr="1974.00" ybr="559.00" rotation="0.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1984.00" ytl="568.00" xbr="2002.00" ybr="579.00" rotation="0.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1907.00" ytl="594.00" xbr="1920.00" ybr="606.00" rotation="0.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1962.00" ytl="557.00" xbr="1975.00" ybr="565.00" rotation="0.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1860.50" ytl="645.50" xbr="1872.50" ybr="652.50" rotation="270.00" occluded="0" z_order="0" label="vehicle" source="file" />
+  </image>
+  <image id="16" name="val_000240.jpg" width="3840" height="2160">
+    <box xtl="0.03" ytl="1957.90" xbr="653.31" ybr="2160.68" rotation="0.19" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="2709.00" ytl="1447.00" xbr="2941.00" ybr="1664.00" rotation="0.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1149.50" ytl="1323.50" xbr="1215.50" ybr="1370.50" rotation="270.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1968.50" ytl="620.50" xbr="2010.50" ybr="649.50" rotation="270.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="2000.50" ytl="608.50" xbr="2034.50" ybr="631.50" rotation="270.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1965.50" ytl="599.50" xbr="1987.50" ybr="620.50" rotation="270.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="2003.00" ytl="633.00" xbr="2021.00" ybr="649.00" rotation="0.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1955.16" ytl="554.28" xbr="1974.04" ybr="569.42" rotation="331.39" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1712.50" ytl="768.50" xbr="1728.50" ybr="783.50" rotation="270.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1896.00" ytl="549.00" xbr="1911.00" ybr="563.00" rotation="0.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1958.00" ytl="547.00" xbr="1973.00" ybr="560.00" rotation="270.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1965.00" ytl="566.00" xbr="1980.00" ybr="576.00" rotation="0.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1910.00" ytl="591.00" xbr="1922.00" ybr="603.00" rotation="270.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1864.50" ytl="641.50" xbr="1875.50" ybr="647.50" rotation="270.00" occluded="0" z_order="0" label="vehicle" source="file" />
+  </image>
+  <image id="17" name="val_000255.jpg" width="3840" height="2160">
+    <box xtl="-0.87" ytl="1549.02" xbr="1034.09" ybr="2158.78" rotation="359.83" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="2914.00" ytl="1776.00" xbr="3338.00" ybr="2122.00" rotation="270.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1284.50" ytl="1188.50" xbr="1340.50" ybr="1213.50" rotation="270.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1970.50" ytl="622.50" xbr="2013.50" ybr="652.50" rotation="270.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="2002.50" ytl="609.50" xbr="2037.50" ybr="633.50" rotation="270.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1966.50" ytl="598.50" xbr="1989.50" ybr="620.50" rotation="270.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="2008.00" ytl="635.00" xbr="2027.00" ybr="652.00" rotation="0.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1721.00" ytl="758.00" xbr="1736.00" ybr="773.00" rotation="270.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1894.00" ytl="548.00" xbr="1911.00" ybr="561.00" rotation="0.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="2026.03" ytl="639.38" xbr="2040.47" ybr="653.12" rotation="45.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1967.00" ytl="565.00" xbr="1981.00" ybr="576.00" rotation="0.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1913.00" ytl="588.00" xbr="1925.00" ybr="600.00" rotation="270.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1961.00" ytl="546.00" xbr="1973.00" ybr="558.00" rotation="270.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1988.00" ytl="567.00" xbr="2001.00" ybr="577.00" rotation="0.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1963.80" ytl="557.01" xbr="1975.78" ybr="564.87" rotation="348.69" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1867.50" ytl="634.50" xbr="1879.50" ybr="641.50" rotation="270.00" occluded="0" z_order="0" label="vehicle" source="file" />
+  </image>
+  <image id="18" name="val_000270.jpg" width="3840" height="2160">
+    <box xtl="335.50" ytl="1447.67" xbr="1376.51" ybr="2024.00" rotation="325.09" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1972.50" ytl="622.50" xbr="2017.50" ybr="654.50" rotation="270.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1397.00" ytl="1091.00" xbr="1443.00" ybr="1117.00" rotation="270.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="2005.00" ytl="610.00" xbr="2041.00" ybr="634.00" rotation="270.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1968.00" ytl="599.00" xbr="1993.00" ybr="620.00" rotation="270.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="2010.22" ytl="637.76" xbr="2031.54" ybr="656.44" rotation="6.34" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1893.00" ytl="547.00" xbr="1912.00" ybr="560.00" rotation="0.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1847.00" ytl="539.00" xbr="1866.00" ybr="552.00" rotation="0.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1730.00" ytl="751.00" xbr="1743.00" ybr="764.00" rotation="270.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1962.50" ytl="545.50" xbr="1975.50" ybr="557.50" rotation="270.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1916.00" ytl="585.00" xbr="1928.00" ybr="597.00" rotation="270.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1964.00" ytl="557.00" xbr="1979.00" ybr="566.00" rotation="0.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1988.00" ytl="566.00" xbr="2001.00" ybr="576.00" rotation="0.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1969.00" ytl="566.00" xbr="1983.00" ybr="575.00" rotation="0.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1871.50" ytl="632.50" xbr="1882.50" ybr="638.50" rotation="270.00" occluded="0" z_order="0" label="vehicle" source="file" />
+  </image>
+  <image id="19" name="val_000285.jpg" width="3840" height="2160">
+    <box xtl="831.28" ytl="1188.59" xbr="1383.20" ybr="1718.99" rotation="359.32" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1116.92" ytl="2100.69" xbr="1194.88" ybr="2141.23" rotation="349.80" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1973.00" ytl="627.00" xbr="2019.00" ybr="657.00" rotation="270.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1479.27" ytl="1023.24" xbr="1519.90" ybr="1048.20" rotation="273.01" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="2008.00" ytl="613.00" xbr="2042.00" ybr="639.00" rotation="270.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1967.50" ytl="599.50" xbr="1994.50" ybr="621.50" rotation="270.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="2019.00" ytl="643.00" xbr="2046.00" ybr="663.00" rotation="0.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="2005.50" ytl="637.50" xbr="2027.50" ybr="650.50" rotation="270.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1890.34" ytl="547.02" xbr="1905.57" ybr="560.68" rotation="71.57" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1990.00" ytl="565.00" xbr="2006.00" ybr="577.00" rotation="0.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1962.50" ytl="544.50" xbr="1976.50" ybr="557.50" rotation="270.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1736.00" ytl="746.00" xbr="1749.00" ybr="759.00" rotation="270.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1969.00" ytl="567.00" xbr="1984.00" ybr="576.00" rotation="0.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1918.00" ytl="583.00" xbr="1930.00" ybr="594.00" rotation="0.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1967.00" ytl="557.00" xbr="1980.00" ybr="566.00" rotation="0.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1890.00" ytl="595.00" xbr="1900.00" ybr="601.00" rotation="270.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1874.50" ytl="628.50" xbr="1886.50" ybr="633.50" rotation="270.00" occluded="0" z_order="0" label="vehicle" source="file" />
+  </image>
+  <image id="20" name="val_000300.jpg" width="3840" height="2160">
+    <box xtl="1068.43" ytl="1096.35" xbr="1477.05" ybr="1491.01" rotation="359.64" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1333.44" ytl="1728.27" xbr="1453.75" ybr="1800.40" rotation="303.44" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1974.00" ytl="630.00" xbr="2021.00" ybr="661.00" rotation="270.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="2010.00" ytl="617.00" xbr="2046.00" ybr="643.00" rotation="270.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1540.97" ytl="970.97" xbr="1578.34" ybr="990.94" rotation="71.57" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1968.50" ytl="601.50" xbr="1996.50" ybr="624.50" rotation="270.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="2023.00" ytl="648.00" xbr="2044.00" ybr="667.00" rotation="0.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="2010.50" ytl="639.50" xbr="2031.50" ybr="655.50" rotation="270.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1889.00" ytl="547.00" xbr="1903.00" ybr="560.00" rotation="0.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1742.00" ytl="742.00" xbr="1756.00" ybr="754.00" rotation="0.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1964.00" ytl="546.00" xbr="1978.00" ybr="558.00" rotation="270.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1991.00" ytl="567.00" xbr="2007.00" ybr="577.00" rotation="0.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1971.00" ytl="568.00" xbr="1985.00" ybr="578.00" rotation="0.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1921.00" ytl="582.00" xbr="1933.00" ybr="593.00" rotation="0.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1968.00" ytl="558.00" xbr="1981.00" ybr="567.00" rotation="0.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1982.00" ytl="567.00" xbr="1993.00" ybr="577.00" rotation="0.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1878.00" ytl="627.00" xbr="1888.00" ybr="633.00" rotation="270.00" occluded="0" z_order="0" label="vehicle" source="file" />
+  </image>
+  <image id="21" name="val_000315.jpg" width="3840" height="2160">
+    <box xtl="1218.46" ytl="1026.51" xbr="1540.20" ybr="1341.41" rotation="358.41" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1509.01" ytl="1464.98" xbr="1581.57" ybr="1525.81" rotation="87.14" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1975.33" ytl="633.94" xbr="2023.77" ybr="666.54" rotation="272.12" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1582.13" ytl="919.00" xbr="1633.55" ybr="945.21" rotation="300.96" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="2012.00" ytl="620.00" xbr="2049.00" ybr="647.00" rotation="270.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1968.50" ytl="603.50" xbr="1999.50" ybr="627.50" rotation="270.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="2015.00" ytl="643.00" xbr="2037.00" ybr="664.00" rotation="0.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="2025.01" ytl="655.30" xbr="2049.39" ybr="673.87" rotation="323.97" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="2039.58" ytl="665.08" xbr="2055.43" ybr="680.92" rotation="315.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="2042.00" ytl="668.00" xbr="2063.00" ybr="677.00" rotation="270.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1966.00" ytl="559.00" xbr="1983.00" ybr="570.00" rotation="0.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1888.00" ytl="547.00" xbr="1902.00" ybr="560.00" rotation="0.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1749.00" ytl="737.00" xbr="1763.00" ybr="750.00" rotation="0.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1965.00" ytl="546.00" xbr="1978.00" ybr="559.00" rotation="270.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1992.00" ytl="567.00" xbr="2006.00" ybr="579.00" rotation="0.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1972.00" ytl="568.00" xbr="1987.00" ybr="579.00" rotation="0.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1922.50" ytl="581.50" xbr="1934.50" ybr="592.50" rotation="270.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1984.00" ytl="569.00" xbr="1995.00" ybr="578.00" rotation="270.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1879.50" ytl="624.50" xbr="1891.50" ybr="631.50" rotation="270.00" occluded="0" z_order="0" label="vehicle" source="file" />
+  </image>
+  <image id="22" name="val_000330.jpg" width="3840" height="2160">
+    <box xtl="1331.00" ytl="972.00" xbr="1587.00" ybr="1225.00" rotation="0.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1596.38" ytl="1285.51" xbr="1652.08" ybr="1333.12" rotation="305.75" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1977.00" ytl="636.00" xbr="2027.00" ybr="670.00" rotation="270.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="2016.50" ytl="619.50" xbr="2050.50" ybr="648.50" rotation="270.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1969.00" ytl="605.00" xbr="2001.00" ybr="629.00" rotation="270.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="2016.97" ytl="646.51" xbr="2044.85" ybr="668.39" rotation="331.93" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1622.68" ytl="894.69" xbr="1655.72" ybr="911.92" rotation="83.66" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="2030.75" ytl="661.34" xbr="2055.15" ybr="680.36" rotation="341.57" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="2038.00" ytl="671.00" xbr="2069.00" ybr="682.00" rotation="270.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1965.50" ytl="545.50" xbr="1979.50" ybr="558.50" rotation="270.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1885.00" ytl="547.00" xbr="1899.00" ybr="559.00" rotation="0.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1754.50" ytl="732.50" xbr="1767.50" ybr="744.50" rotation="270.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1973.00" ytl="570.00" xbr="1987.00" ybr="579.00" rotation="0.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1924.00" ytl="580.00" xbr="1935.00" ybr="591.00" rotation="270.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1985.00" ytl="568.00" xbr="1996.00" ybr="577.00" rotation="270.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1970.00" ytl="561.00" xbr="1983.00" ybr="567.00" rotation="0.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1971.00" ytl="564.00" xbr="1983.00" ybr="570.00" rotation="0.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1882.50" ytl="623.50" xbr="1893.50" ybr="629.50" rotation="270.00" occluded="0" z_order="0" label="vehicle" source="file" />
+  </image>
+  <image id="23" name="val_000345.jpg" width="3840" height="2160">
+    <box xtl="1410.00" ytl="926.00" xbr="1627.00" ybr="1141.00" rotation="270.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1977.50" ytl="640.50" xbr="2028.50" ybr="674.50" rotation="270.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1659.50" ytl="1172.50" xbr="1710.50" ybr="1206.50" rotation="270.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="2016.50" ytl="624.50" xbr="2055.50" ybr="654.50" rotation="270.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1970.00" ytl="608.00" xbr="2002.00" ybr="632.00" rotation="270.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="2032.50" ytl="672.50" xbr="2079.50" ybr="688.50" rotation="270.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="2036.00" ytl="666.00" xbr="2061.00" ybr="689.00" rotation="0.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="2028.00" ytl="654.00" xbr="2054.00" ybr="676.00" rotation="0.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1652.50" ytl="866.50" xbr="1679.50" ybr="882.50" rotation="270.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1883.00" ytl="547.00" xbr="1897.00" ybr="560.00" rotation="0.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1966.00" ytl="546.00" xbr="1980.00" ybr="558.00" rotation="270.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1970.00" ytl="560.00" xbr="1985.00" ybr="571.00" rotation="0.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1761.00" ytl="727.00" xbr="1774.00" ybr="739.00" rotation="0.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1695.85" ytl="1131.05" xbr="1710.77" ybr="1140.88" rotation="281.31" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1973.00" ytl="571.00" xbr="1988.00" ybr="580.00" rotation="0.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1925.00" ytl="579.00" xbr="1936.00" ybr="589.00" rotation="0.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1987.00" ytl="571.00" xbr="1997.00" ybr="580.00" rotation="0.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1652.00" ytl="1140.00" xbr="1672.00" ybr="1144.00" rotation="270.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1883.00" ytl="620.00" xbr="1895.00" ybr="626.00" rotation="270.00" occluded="0" z_order="0" label="vehicle" source="file" />
+  </image>
+  <image id="24" name="val_000360.jpg" width="3840" height="2160">
+    <box xtl="1471.43" ytl="890.74" xbr="1659.24" ybr="1077.53" rotation="358.90" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1979.00" ytl="643.00" xbr="2033.00" ybr="679.00" rotation="270.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="2020.00" ytl="650.00" xbr="2088.00" ybr="676.00" rotation="270.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="2019.00" ytl="629.00" xbr="2060.00" ybr="660.00" rotation="270.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1704.48" ytl="1083.99" xbr="1749.21" ybr="1111.47" rotation="78.69" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1972.00" ytl="610.00" xbr="2004.00" ybr="634.00" rotation="270.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1675.50" ytl="842.50" xbr="1700.50" ybr="856.50" rotation="270.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1972.00" ytl="562.00" xbr="1990.00" ybr="580.00" rotation="270.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="2054.00" ytl="698.00" xbr="2076.00" ybr="712.00" rotation="270.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1881.00" ytl="547.00" xbr="1895.00" ybr="560.00" rotation="0.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1967.50" ytl="547.50" xbr="1980.50" ybr="559.50" rotation="270.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1768.19" ytl="722.23" xbr="1781.21" ybr="733.98" rotation="71.57" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1927.00" ytl="578.00" xbr="1938.00" ybr="589.00" rotation="270.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1886.50" ytl="619.50" xbr="1897.50" ybr="625.50" rotation="270.00" occluded="0" z_order="0" label="vehicle" source="file" />
+  </image>
+  <image id="25" name="val_000375.jpg" width="3840" height="2160">
+    <box xtl="1522.83" ytl="857.55" xbr="1689.07" ybr="1018.17" rotation="358.15" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1982.00" ytl="647.00" xbr="2035.00" ybr="684.00" rotation="270.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="2023.00" ytl="632.00" xbr="2064.00" ybr="665.00" rotation="270.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="2040.50" ytl="672.50" xbr="2079.50" ybr="700.50" rotation="270.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1736.50" ytl="1016.50" xbr="1775.50" ybr="1040.50" rotation="270.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1972.50" ytl="611.50" xbr="2006.50" ybr="636.50" rotation="270.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="2046.23" ytl="666.49" xbr="2074.08" ybr="683.66" rotation="6.01" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1696.00" ytl="820.00" xbr="1719.00" ybr="835.00" rotation="270.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="2061.50" ytl="711.50" xbr="2084.50" ybr="725.50" rotation="270.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1972.00" ytl="564.00" xbr="1990.00" ybr="580.00" rotation="270.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1879.00" ytl="547.00" xbr="1894.00" ybr="559.00" rotation="0.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1968.00" ytl="548.00" xbr="1980.00" ybr="560.00" rotation="270.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1773.00" ytl="719.00" xbr="1785.00" ybr="730.00" rotation="0.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1951.50" ytl="547.50" xbr="1963.50" ybr="558.50" rotation="270.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1929.00" ytl="578.00" xbr="1939.00" ybr="588.00" rotation="270.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1888.50" ytl="616.50" xbr="1899.50" ybr="622.50" rotation="270.00" occluded="0" z_order="0" label="vehicle" source="file" />
+  </image>
+  <image id="26" name="val_000390.jpg" width="3840" height="2160">
+    <box xtl="1563.50" ytl="832.50" xbr="1713.50" ybr="979.50" rotation="270.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1982.00" ytl="649.00" xbr="2038.00" ybr="687.00" rotation="270.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="2024.50" ytl="634.50" xbr="2067.50" ybr="668.50" rotation="270.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="2050.00" ytl="684.00" xbr="2080.00" ybr="714.00" rotation="270.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1973.00" ytl="613.00" xbr="2007.00" ybr="639.00" rotation="270.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1760.46" ytl="956.32" xbr="1789.04" ybr="984.18" rotation="315.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="2045.17" ytl="671.51" xbr="2078.43" ybr="695.28" rotation="341.57" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="2069.00" ytl="726.00" xbr="2093.00" ybr="740.00" rotation="270.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1711.00" ytl="801.00" xbr="1734.00" ybr="814.00" rotation="270.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1971.00" ytl="564.00" xbr="1988.00" ybr="579.00" rotation="270.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1875.00" ytl="547.00" xbr="1891.00" ybr="559.00" rotation="0.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1968.00" ytl="547.00" xbr="1981.00" ybr="560.00" rotation="270.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1778.00" ytl="714.00" xbr="1789.00" ybr="725.00" rotation="270.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1930.00" ytl="576.00" xbr="1940.00" ybr="586.00" rotation="270.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1889.00" ytl="614.00" xbr="1901.00" ybr="620.00" rotation="270.00" occluded="0" z_order="0" label="vehicle" source="file" />
+  </image>
+  <image id="27" name="val_000405.jpg" width="3840" height="2160">
+    <box xtl="1599.50" ytl="808.50" xbr="1735.50" ybr="941.50" rotation="270.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1983.50" ytl="651.50" xbr="2041.50" ybr="690.50" rotation="270.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="2027.50" ytl="636.50" xbr="2072.50" ybr="672.50" rotation="270.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1973.50" ytl="614.50" xbr="2008.50" ybr="640.50" rotation="270.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="2048.55" ytl="677.64" xbr="2082.91" ybr="702.34" rotation="347.01" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="2056.00" ytl="699.00" xbr="2087.00" ybr="723.00" rotation="0.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1779.42" ytl="912.76" xbr="1806.66" ybr="937.70" rotation="311.99" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="2077.50" ytl="742.50" xbr="2104.50" ybr="756.50" rotation="270.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1728.56" ytl="782.92" xbr="1749.50" ybr="796.65" rotation="278.13" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1972.00" ytl="563.00" xbr="1989.00" ybr="578.00" rotation="270.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1873.00" ytl="545.00" xbr="1888.00" ybr="558.00" rotation="0.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1848.00" ytl="541.00" xbr="1863.00" ybr="552.00" rotation="0.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1968.50" ytl="546.50" xbr="1981.50" ybr="558.50" rotation="270.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1782.00" ytl="707.00" xbr="1794.00" ybr="718.00" rotation="0.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1986.50" ytl="568.50" xbr="1998.50" ybr="579.50" rotation="270.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1931.00" ytl="574.00" xbr="1941.00" ybr="584.00" rotation="270.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1891.00" ytl="611.00" xbr="1902.00" ybr="616.00" rotation="270.00" occluded="0" z_order="0" label="vehicle" source="file" />
+  </image>
+  <image id="28" name="val_000420.jpg" width="3840" height="2160">
+    <box xtl="1629.00" ytl="789.00" xbr="1756.00" ybr="910.00" rotation="270.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1984.50" ytl="655.50" xbr="2045.50" ybr="695.50" rotation="270.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="2030.85" ytl="640.34" xbr="2078.41" ybr="676.81" rotation="271.85" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="2048.26" ytl="684.94" xbr="2083.66" ybr="713.08" rotation="342.90" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1974.50" ytl="616.50" xbr="2010.50" ybr="643.50" rotation="270.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="2062.00" ytl="708.00" xbr="2095.00" ybr="736.00" rotation="0.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1795.79" ytl="879.62" xbr="1824.62" ybr="899.59" rotation="71.57" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="2088.00" ytl="764.00" xbr="2119.00" ybr="779.00" rotation="270.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1745.50" ytl="768.50" xbr="1764.50" ybr="782.50" rotation="270.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1974.00" ytl="564.00" xbr="1990.00" ybr="580.00" rotation="270.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1871.00" ytl="546.00" xbr="1885.00" ybr="558.00" rotation="0.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1969.00" ytl="547.00" xbr="1981.00" ybr="559.00" rotation="270.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1787.00" ytl="703.00" xbr="1798.00" ybr="714.00" rotation="270.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1989.00" ytl="570.00" xbr="2000.00" ybr="580.00" rotation="0.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1932.00" ytl="574.00" xbr="1942.00" ybr="584.00" rotation="270.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="2028.50" ytl="637.50" xbr="2041.50" ybr="643.50" rotation="270.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1893.50" ytl="609.50" xbr="1903.50" ybr="614.50" rotation="270.00" occluded="0" z_order="0" label="vehicle" source="file" />
+  </image>
+  <image id="29" name="val_000435.jpg" width="3840" height="2160">
+    <box xtl="1655.00" ytl="773.00" xbr="1771.00" ybr="881.00" rotation="270.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1985.50" ytl="658.50" xbr="2047.50" ybr="699.50" rotation="270.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="2034.78" ytl="642.80" xbr="2084.87" ybr="680.64" rotation="273.81" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="2051.30" ytl="694.67" xbr="2087.28" ybr="726.55" rotation="356.42" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="2069.00" ytl="717.00" xbr="2104.00" ybr="749.00" rotation="0.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1975.50" ytl="617.50" xbr="2011.50" ybr="644.50" rotation="270.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="2102.03" ytl="788.18" xbr="2136.08" ybr="805.75" rotation="275.19" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1811.00" ytl="851.00" xbr="1837.00" ybr="869.00" rotation="270.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1758.50" ytl="754.50" xbr="1776.50" ybr="767.50" rotation="270.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1975.00" ytl="565.00" xbr="1991.00" ybr="579.00" rotation="0.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1868.00" ytl="543.00" xbr="1883.00" ybr="557.00" rotation="0.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1969.50" ytl="546.50" xbr="1982.50" ybr="558.50" rotation="270.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1854.00" ytl="541.00" xbr="1868.00" ybr="552.00" rotation="0.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1791.00" ytl="699.00" xbr="1802.00" ybr="709.00" rotation="0.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1934.00" ytl="572.00" xbr="1944.00" ybr="582.00" rotation="270.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1991.00" ytl="570.00" xbr="2002.00" ybr="579.00" rotation="0.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="2031.50" ytl="638.50" xbr="2043.50" ybr="645.50" rotation="270.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1895.00" ytl="607.00" xbr="1905.00" ybr="611.00" rotation="270.00" occluded="0" z_order="0" label="vehicle" source="file" />
+  </image>
+  <image id="30" name="val_000450.jpg" width="3840" height="2160">
+    <box xtl="1676.00" ytl="758.00" xbr="1784.00" ybr="858.00" rotation="270.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1986.50" ytl="661.50" xbr="2051.50" ybr="705.50" rotation="270.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="2039.50" ytl="647.50" xbr="2088.50" ybr="685.50" rotation="270.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="2052.00" ytl="706.00" xbr="2094.00" ybr="739.00" rotation="0.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="2076.00" ytl="733.00" xbr="2115.00" ybr="766.00" rotation="0.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1975.50" ytl="619.50" xbr="2012.50" ybr="647.50" rotation="270.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="2118.92" ytl="820.58" xbr="2157.01" ybr="840.92" rotation="277.13" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1823.85" ytl="823.71" xbr="1844.65" ybr="843.79" rotation="45.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1975.00" ytl="564.00" xbr="1992.00" ybr="579.00" rotation="0.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1770.00" ytl="743.00" xbr="1787.00" ybr="754.00" rotation="270.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1866.00" ytl="543.00" xbr="1880.00" ybr="556.00" rotation="0.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1968.50" ytl="546.50" xbr="1980.50" ybr="557.50" rotation="270.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1796.00" ytl="695.00" xbr="1806.00" ybr="705.00" rotation="270.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1934.50" ytl="570.50" xbr="1944.50" ybr="579.50" rotation="270.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1991.00" ytl="570.00" xbr="2001.00" ybr="579.00" rotation="0.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="2033.50" ytl="640.50" xbr="2044.50" ybr="648.50" rotation="270.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1896.00" ytl="604.00" xbr="1906.00" ybr="610.00" rotation="270.00" occluded="0" z_order="0" label="vehicle" source="file" />
+  </image>
+  <image id="31" name="val_000465.jpg" width="3840" height="2160">
+    <box xtl="1693.50" ytl="746.50" xbr="1794.50" ybr="836.50" rotation="270.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1985.50" ytl="666.50" xbr="2054.50" ybr="710.50" rotation="270.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="2043.00" ytl="652.00" xbr="2094.00" ybr="691.00" rotation="270.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="2054.18" ytl="717.73" xbr="2098.16" ybr="754.48" rotation="357.88" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="2084.00" ytl="750.00" xbr="2126.00" ybr="785.00" rotation="0.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1976.00" ytl="621.00" xbr="2015.00" ybr="650.00" rotation="270.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="2141.81" ytl="863.74" xbr="2187.91" ybr="886.15" rotation="273.18" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1834.52" ytl="803.51" xbr="1852.48" ybr="821.49" rotation="315.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1863.00" ytl="543.00" xbr="1879.00" ybr="556.00" rotation="0.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1780.00" ytl="733.00" xbr="1797.00" ybr="744.00" rotation="270.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1969.00" ytl="547.00" xbr="1981.00" ybr="557.00" rotation="270.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1976.00" ytl="565.00" xbr="1988.00" ybr="575.00" rotation="0.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1798.50" ytl="692.50" xbr="1810.50" ybr="701.50" rotation="270.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1992.00" ytl="570.00" xbr="2003.00" ybr="579.00" rotation="0.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1935.50" ytl="569.50" xbr="1945.50" ybr="578.50" rotation="270.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="2033.50" ytl="644.50" xbr="2044.50" ybr="650.50" rotation="270.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1897.50" ytl="602.50" xbr="1907.50" ybr="607.50" rotation="270.00" occluded="0" z_order="0" label="vehicle" source="file" />
+  </image>
+  <image id="32" name="val_000480.jpg" width="3840" height="2160">
+    <box xtl="1709.50" ytl="735.50" xbr="1804.50" ybr="819.50" rotation="270.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1987.50" ytl="669.50" xbr="2058.50" ybr="717.50" rotation="270.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="2048.50" ytl="654.50" xbr="2101.50" ybr="696.50" rotation="270.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="2059.00" ytl="732.00" xbr="2107.00" ybr="774.00" rotation="0.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="2096.00" ytl="770.00" xbr="2142.00" ybr="810.00" rotation="0.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="2174.42" ytl="923.51" xbr="2227.88" ybr="951.60" rotation="280.62" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1976.50" ytl="622.50" xbr="2017.50" ybr="652.50" rotation="270.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1843.83" ytl="784.91" xbr="1861.99" ybr="803.07" rotation="320.19" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1976.00" ytl="565.00" xbr="1990.00" ybr="579.00" rotation="270.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1861.00" ytl="542.00" xbr="1876.00" ybr="554.00" rotation="0.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1969.00" ytl="545.00" xbr="1982.00" ybr="558.00" rotation="270.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1792.00" ytl="724.00" xbr="1807.00" ybr="735.00" rotation="270.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1804.50" ytl="688.50" xbr="1814.50" ybr="697.50" rotation="270.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="2034.50" ytl="645.50" xbr="2045.50" ybr="653.50" rotation="270.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1994.00" ytl="570.00" xbr="2005.00" ybr="578.00" rotation="0.00" occluded="0" z_order="0" label="vehicle" source="file" />
+  </image>
+  <image id="33" name="val_000495.jpg" width="3840" height="2160">
+    <box xtl="1725.50" ytl="727.50" xbr="1814.50" ybr="805.50" rotation="270.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1989.50" ytl="676.50" xbr="2062.50" ybr="724.50" rotation="270.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="2052.50" ytl="659.50" xbr="2109.50" ybr="703.50" rotation="270.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="2068.00" ytl="751.00" xbr="2121.00" ybr="797.00" rotation="0.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="2112.00" ytl="796.00" xbr="2164.00" ybr="841.00" rotation="0.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="2220.32" ytl="1013.88" xbr="2286.00" ybr="1048.06" rotation="280.62" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1980.00" ytl="626.00" xbr="2020.00" ybr="656.00" rotation="270.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1851.47" ytl="772.83" xbr="1868.03" ybr="788.67" rotation="315.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1977.50" ytl="565.50" xbr="1991.50" ybr="578.50" rotation="270.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1860.00" ytl="542.00" xbr="1875.00" ybr="553.00" rotation="0.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1971.00" ytl="545.00" xbr="1984.00" ybr="557.00" rotation="0.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1804.00" ytl="715.00" xbr="1817.00" ybr="726.00" rotation="270.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1876.00" ytl="541.00" xbr="1888.00" ybr="552.00" rotation="0.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1846.00" ytl="540.00" xbr="1857.00" ybr="550.00" rotation="0.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1811.08" ytl="685.53" xbr="1821.92" ybr="695.47" rotation="63.43" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1938.00" ytl="567.00" xbr="1948.00" ybr="575.00" rotation="0.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1996.00" ytl="572.00" xbr="2006.00" ybr="579.00" rotation="0.00" occluded="0" z_order="0" label="vehicle" source="file" />
+  </image>
+  <image id="34" name="val_000510.jpg" width="3840" height="2160">
+    <box xtl="1289.45" ytl="1474.94" xbr="1545.13" ybr="1692.06" rotation="358.94" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="976.79" ytl="1485.23" xbr="1265.42" ybr="1675.53" rotation="356.78" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1739.00" ytl="718.00" xbr="1823.00" ybr="790.00" rotation="270.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="2291.32" ytl="1148.37" xbr="2381.25" ybr="1193.94" rotation="81.09" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1991.50" ytl="679.50" xbr="2069.50" ybr="730.50" rotation="270.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="2134.00" ytl="826.00" xbr="2192.00" ybr="878.00" rotation="0.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="2057.00" ytl="661.00" xbr="2120.00" ybr="708.00" rotation="270.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="2080.00" ytl="772.00" xbr="2138.00" ybr="823.00" rotation="0.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1981.50" ytl="627.50" xbr="2024.50" ybr="659.50" rotation="270.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1855.50" ytl="759.50" xbr="1874.50" ybr="773.50" rotation="270.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1858.00" ytl="541.00" xbr="1877.00" ybr="553.00" rotation="0.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1972.00" ytl="544.00" xbr="1985.00" ybr="557.00" rotation="270.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1979.00" ytl="565.00" xbr="1993.00" ybr="577.00" rotation="0.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1811.62" ytl="707.23" xbr="1827.25" ybr="717.59" rotation="279.46" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1847.00" ytl="539.00" xbr="1858.00" ybr="549.00" rotation="0.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1816.00" ytl="682.00" xbr="1826.00" ybr="692.00" rotation="270.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="2039.00" ytl="652.00" xbr="2049.00" ybr="660.00" rotation="270.00" occluded="0" z_order="0" label="vehicle" source="file" />
+  </image>
+  <image id="35" name="val_000525.jpg" width="3840" height="2160">
+    <box xtl="1534.84" ytl="1155.35" xbr="1689.70" ybr="1284.02" rotation="356.26" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1370.98" ytl="1129.88" xbr="1526.38" ybr="1233.53" rotation="357.69" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="2416.99" ytl="1395.37" xbr="2541.78" ybr="1457.07" rotation="276.71" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1749.50" ytl="707.50" xbr="1829.50" ybr="774.50" rotation="270.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1993.50" ytl="683.50" xbr="2074.50" ybr="737.50" rotation="270.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="2159.81" ytl="863.00" xbr="2228.21" ybr="922.47" rotation="1.06" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="2094.00" ytl="795.00" xbr="2160.00" ybr="853.00" rotation="0.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="2063.00" ytl="666.00" xbr="2127.00" ybr="714.00" rotation="270.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1983.50" ytl="628.50" xbr="2028.50" ybr="660.50" rotation="270.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1968.00" ytl="543.00" xbr="1987.00" ybr="556.00" rotation="0.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1859.88" ytl="742.41" xbr="1876.53" ybr="756.38" rotation="63.43" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1857.00" ytl="540.00" xbr="1874.00" ybr="552.00" rotation="0.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1980.00" ytl="564.00" xbr="1994.00" ybr="575.00" rotation="0.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1820.00" ytl="698.00" xbr="1834.00" ybr="708.00" rotation="270.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1820.50" ytl="678.50" xbr="1830.50" ybr="687.50" rotation="270.00" occluded="0" z_order="0" label="vehicle" source="file" />
+  </image>
+  <image id="36" name="val_000540.jpg" width="3840" height="2160">
+    <box xtl="2700.04" ytl="1975.96" xbr="2928.18" ybr="2107.18" rotation="276.71" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1650.03" ytl="1001.03" xbr="1757.37" ybr="1096.38" rotation="357.93" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1554.50" ytl="970.37" xbr="1661.13" ybr="1042.73" rotation="357.06" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="2194.10" ytl="916.91" xbr="2275.47" ybr="987.50" rotation="0.99" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="2110.69" ytl="828.06" xbr="2184.78" ybr="896.00" rotation="1.94" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1995.00" ytl="688.00" xbr="2081.00" ybr="746.00" rotation="270.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1759.00" ytl="698.00" xbr="1835.00" ybr="762.00" rotation="270.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="2069.07" ytl="671.58" xbr="2134.75" ybr="723.74" rotation="271.68" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1985.00" ytl="632.00" xbr="2030.00" ybr="665.00" rotation="270.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1979.50" ytl="567.50" xbr="1999.50" ybr="584.50" rotation="270.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1980.00" ytl="598.00" xbr="2020.00" ybr="605.00" rotation="0.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1861.17" ytl="731.94" xbr="1876.03" ybr="745.46" rotation="63.43" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1975.00" ytl="543.00" xbr="1988.00" ybr="556.00" rotation="270.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1827.00" ytl="692.00" xbr="1841.00" ybr="702.00" rotation="270.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="2041.00" ytl="654.00" xbr="2057.00" ybr="662.00" rotation="270.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1824.05" ytl="674.38" xbr="1834.07" ybr="684.20" rotation="348.69" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1938.50" ytl="561.50" xbr="1948.50" ybr="570.50" rotation="270.00" occluded="0" z_order="0" label="vehicle" source="file" />
+  </image>
+  <image id="37" name="val_000555.jpg" width="3840" height="2160">
+    <box xtl="2243.87" ytl="989.95" xbr="2342.36" ybr="1077.47" rotation="0.84" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="2131.84" ytl="871.05" xbr="2216.90" ybr="951.53" rotation="0.87" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1717.00" ytl="908.00" xbr="1801.00" ybr="983.00" rotation="0.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1996.50" ytl="695.50" xbr="2087.50" ybr="755.50" rotation="270.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1768.00" ytl="690.00" xbr="1841.00" ybr="751.00" rotation="270.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1664.02" ytl="878.81" xbr="1746.16" ybr="932.67" rotation="350.75" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="2076.00" ytl="678.00" xbr="2145.00" ybr="733.00" rotation="270.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1986.50" ytl="633.50" xbr="2032.50" ybr="668.50" rotation="270.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1981.00" ytl="567.00" xbr="1999.00" ybr="583.00" rotation="270.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1981.00" ytl="597.00" xbr="2002.00" ybr="607.00" rotation="0.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1861.28" ytl="720.49" xbr="1875.72" ybr="733.51" rotation="315.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1975.50" ytl="542.50" xbr="1989.50" ybr="555.50" rotation="270.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1889.00" ytl="538.00" xbr="1902.00" ybr="551.00" rotation="270.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1824.00" ytl="666.00" xbr="1839.00" ybr="677.00" rotation="270.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="2005.00" ytl="598.00" xbr="2022.00" ybr="606.00" rotation="0.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1835.00" ytl="686.00" xbr="1849.00" ybr="694.00" rotation="270.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="2046.00" ytl="660.00" xbr="2056.00" ybr="668.00" rotation="270.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="2031.00" ytl="608.00" xbr="2041.00" ybr="614.00" rotation="270.00" occluded="0" z_order="0" label="vehicle" source="file" />
+  </image>
+  <image id="38" name="val_000570.jpg" width="3840" height="2160">
+    <box xtl="2315.70" ytl="1100.95" xbr="2443.77" ybr="1216.89" rotation="1.23" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="2159.61" ytl="932.24" xbr="2260.75" ybr="1030.46" rotation="2.10" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1998.50" ytl="703.50" xbr="2094.50" ybr="766.50" rotation="270.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1763.00" ytl="850.00" xbr="1831.00" ybr="912.00" rotation="0.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="2084.50" ytl="685.50" xbr="2155.50" ybr="743.50" rotation="270.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1776.87" ytl="683.22" xbr="1846.53" ybr="741.48" rotation="87.40" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1735.52" ytl="820.77" xbr="1803.92" ybr="862.41" rotation="342.65" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1990.28" ytl="637.28" xbr="2037.03" ybr="673.37" rotation="272.12" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1983.00" ytl="598.00" xbr="2003.00" ybr="609.00" rotation="0.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1854.00" ytl="539.00" xbr="1870.00" ybr="551.00" rotation="0.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1891.00" ytl="539.00" xbr="1904.00" ybr="552.00" rotation="270.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1983.00" ytl="566.00" xbr="1998.00" ybr="577.00" rotation="0.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1861.74" ytl="712.60" xbr="1874.76" ybr="724.90" rotation="315.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1977.50" ytl="543.50" xbr="1990.50" ybr="555.50" rotation="270.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="2006.00" ytl="598.00" xbr="2024.00" ybr="606.00" rotation="0.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1841.50" ytl="679.50" xbr="1854.50" ybr="689.50" rotation="270.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="2047.00" ytl="664.00" xbr="2058.00" ybr="673.00" rotation="270.00" occluded="0" z_order="0" label="vehicle" source="file" />
+  </image>
+  <image id="39" name="val_000585.jpg" width="3840" height="2160">
+    <box xtl="2430.00" ytl="1282.00" xbr="2611.00" ybr="1456.00" rotation="0.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="2196.57" ytl="1019.24" xbr="2322.96" ybr="1144.41" rotation="1.72" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="2001.00" ytl="714.00" xbr="2101.00" ybr="780.00" rotation="270.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="2090.00" ytl="695.00" xbr="2167.00" ybr="754.00" rotation="270.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1784.50" ytl="679.50" xbr="1851.50" ybr="733.50" rotation="270.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1792.82" ytl="806.64" xbr="1853.00" ybr="858.42" rotation="356.27" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1783.02" ytl="781.41" xbr="1838.56" ybr="816.00" rotation="340.82" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1991.00" ytl="642.00" xbr="2041.00" ybr="678.00" rotation="270.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1984.00" ytl="599.00" xbr="2004.00" ybr="611.00" rotation="0.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1853.00" ytl="539.00" xbr="1869.00" ybr="551.00" rotation="0.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1978.00" ytl="543.00" xbr="1992.00" ybr="556.00" rotation="0.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="2008.00" ytl="599.00" xbr="2025.00" ybr="609.00" rotation="0.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1984.00" ytl="568.00" xbr="1999.00" ybr="579.00" rotation="0.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1893.00" ytl="540.00" xbr="1906.00" ybr="552.00" rotation="0.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1861.50" ytl="707.50" xbr="1875.50" ybr="718.50" rotation="270.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1847.50" ytl="676.50" xbr="1859.50" ybr="685.50" rotation="270.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="2050.00" ytl="668.00" xbr="2060.00" ybr="678.00" rotation="270.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1835.00" ytl="667.00" xbr="1846.00" ybr="676.00" rotation="270.00" occluded="0" z_order="0" label="vehicle" source="file" />
+  </image>
+  <image id="40" name="val_000600.jpg" width="3840" height="2160">
+    <box xtl="2614.23" ytl="1671.73" xbr="2990.17" ybr="1931.79" rotation="62.22" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="2250.34" ytl="1153.96" xbr="2425.85" ybr="1321.63" rotation="271.77" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="2002.50" ytl="722.50" xbr="2108.50" ybr="793.50" rotation="270.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="2096.50" ytl="704.50" xbr="2177.50" ybr="766.50" rotation="270.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1791.50" ytl="675.50" xbr="1855.50" ybr="726.50" rotation="270.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1817.00" ytl="776.00" xbr="1867.00" ybr="821.00" rotation="0.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1992.50" ytl="646.50" xbr="2043.50" ybr="684.50" rotation="270.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1819.53" ytl="756.53" xbr="1862.82" ybr="780.02" rotation="357.21" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="3163.00" ytl="1745.00" xbr="3223.00" ybr="1759.00" rotation="270.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1984.00" ytl="600.00" xbr="2005.00" ybr="613.00" rotation="0.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1984.00" ytl="569.00" xbr="2000.00" ybr="580.00" rotation="0.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1895.00" ytl="540.00" xbr="1908.00" ybr="553.00" rotation="270.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="2008.00" ytl="601.00" xbr="2026.00" ybr="610.00" rotation="0.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1978.50" ytl="544.50" xbr="1991.50" ybr="556.50" rotation="270.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1857.50" ytl="538.50" xbr="1872.50" ybr="548.50" rotation="270.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1851.00" ytl="539.00" xbr="1863.00" ybr="551.00" rotation="270.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1861.00" ytl="701.00" xbr="1874.00" ybr="712.00" rotation="270.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="2050.00" ytl="671.00" xbr="2063.00" ybr="682.00" rotation="270.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1852.50" ytl="672.50" xbr="1864.50" ybr="679.50" rotation="270.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1838.00" ytl="666.00" xbr="1848.00" ybr="674.00" rotation="270.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="2036.00" ytl="614.00" xbr="2046.00" ybr="620.00" rotation="270.00" occluded="0" z_order="0" label="vehicle" source="file" />
+  </image>
+  <image id="41" name="val_000615.jpg" width="3840" height="2160">
+    <box xtl="2335.50" ytl="1399.50" xbr="2619.50" ybr="1650.50" rotation="270.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="2003.50" ytl="732.50" xbr="2118.50" ybr="808.50" rotation="270.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="2103.44" ytl="715.08" xbr="2189.20" ybr="780.06" rotation="271.27" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1800.81" ytl="671.30" xbr="1856.02" ybr="721.77" rotation="86.42" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1993.00" ytl="650.00" xbr="2047.00" ybr="690.00" rotation="270.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1835.00" ytl="752.00" xbr="1879.00" ybr="793.00" rotation="0.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1840.43" ytl="730.64" xbr="1881.59" ybr="759.10" rotation="12.88" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1984.00" ytl="601.00" xbr="2005.00" ybr="615.00" rotation="0.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="2008.00" ytl="601.00" xbr="2027.00" ybr="612.00" rotation="0.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1893.00" ytl="541.00" xbr="1909.00" ybr="553.00" rotation="0.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1978.50" ytl="544.50" xbr="1991.50" ybr="556.50" rotation="270.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1984.00" ytl="570.00" xbr="1999.00" ybr="580.00" rotation="0.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1860.00" ytl="695.00" xbr="1873.00" ybr="706.00" rotation="270.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="2053.50" ytl="677.50" xbr="2064.50" ybr="687.50" rotation="270.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1855.50" ytl="668.50" xbr="1866.50" ybr="676.50" rotation="270.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1839.00" ytl="663.00" xbr="1849.00" ybr="671.00" rotation="270.00" occluded="0" z_order="0" label="vehicle" source="file" />
+  </image>
+  <image id="42" name="val_000630.jpg" width="3840" height="2160">
+    <box xtl="2548.00" ytl="1847.00" xbr="2983.00" ybr="2161.00" rotation="0.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="2005.00" ytl="744.00" xbr="2127.00" ybr="824.00" rotation="270.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="2110.30" ytl="726.72" xbr="2201.39" ybr="795.08" rotation="271.27" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1806.22" ytl="666.12" xbr="1861.62" ybr="716.41" rotation="86.19" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1993.50" ytl="655.50" xbr="2048.50" ybr="695.50" rotation="270.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1847.55" ytl="730.31" xbr="1889.05" ybr="767.63" rotation="354.29" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1855.88" ytl="715.03" xbr="1893.16" ybr="739.05" rotation="16.19" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1984.00" ytl="602.00" xbr="2005.00" ybr="617.00" rotation="0.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1891.00" ytl="542.00" xbr="1911.00" ybr="554.00" rotation="0.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="2009.00" ytl="602.00" xbr="2027.00" ybr="614.00" rotation="0.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1860.00" ytl="539.00" xbr="1875.00" ybr="551.00" rotation="0.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1847.00" ytl="540.00" xbr="1861.00" ybr="552.00" rotation="0.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1983.00" ytl="572.00" xbr="1999.00" ybr="581.00" rotation="0.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1978.00" ytl="546.00" xbr="1991.00" ybr="557.00" rotation="270.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="2052.00" ytl="681.00" xbr="2065.00" ybr="692.00" rotation="270.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1861.00" ytl="690.00" xbr="1873.00" ybr="700.00" rotation="270.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1857.00" ytl="665.00" xbr="1870.00" ybr="674.00" rotation="270.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="2037.00" ytl="617.00" xbr="2048.00" ybr="624.00" rotation="270.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1918.50" ytl="583.50" xbr="1928.50" ybr="588.50" rotation="270.00" occluded="0" z_order="0" label="vehicle" source="file" />
+  </image>
+  <image id="43" name="val_000645.jpg" width="3840" height="2160">
+    <box xtl="2006.37" ytl="755.30" xbr="2137.17" ybr="842.03" rotation="271.85" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="2119.97" ytl="734.37" xbr="2221.07" ybr="813.49" rotation="271.17" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1813.50" ytl="662.50" xbr="1866.50" ybr="710.50" rotation="270.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1995.00" ytl="659.00" xbr="2053.00" ybr="701.00" rotation="270.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1861.00" ytl="715.00" xbr="1897.00" ybr="750.00" rotation="0.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1869.94" ytl="700.19" xbr="1905.86" ybr="723.03" rotation="22.17" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1985.00" ytl="603.00" xbr="2005.00" ybr="620.00" rotation="0.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="2010.00" ytl="603.00" xbr="2028.00" ybr="616.00" rotation="0.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1898.00" ytl="542.00" xbr="1913.00" ybr="555.00" rotation="0.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1858.00" ytl="540.00" xbr="1874.00" ybr="552.00" rotation="0.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1977.50" ytl="546.50" xbr="1990.50" ybr="558.50" rotation="270.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1845.00" ytl="541.00" xbr="1858.00" ybr="552.00" rotation="0.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="2053.00" ytl="687.00" xbr="2065.00" ybr="698.00" rotation="0.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1984.00" ytl="573.00" xbr="1998.00" ybr="582.00" rotation="0.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1862.50" ytl="684.50" xbr="1873.50" ybr="694.50" rotation="270.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="2037.00" ytl="620.00" xbr="2049.00" ybr="626.00" rotation="270.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1861.50" ytl="661.50" xbr="1871.50" ybr="668.50" rotation="270.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1918.50" ytl="583.50" xbr="1929.50" ybr="587.50" rotation="270.00" occluded="0" z_order="0" label="vehicle" source="file" />
+  </image>
+  <image id="44" name="val_000660.jpg" width="3840" height="2160">
+    <box xtl="2009.50" ytl="770.50" xbr="2147.50" ybr="861.50" rotation="270.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="2124.93" ytl="740.23" xbr="2244.80" ybr="826.91" rotation="271.08" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1994.50" ytl="661.50" xbr="2057.50" ybr="705.50" rotation="270.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1817.36" ytl="656.28" xbr="1871.86" ybr="702.32" rotation="87.80" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1869.94" ytl="698.23" xbr="1904.04" ybr="731.03" rotation="355.76" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1881.50" ytl="687.41" xbr="1914.70" ybr="707.19" rotation="26.57" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1985.00" ytl="603.00" xbr="2006.00" ybr="621.00" rotation="0.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="2009.00" ytl="603.00" xbr="2028.00" ybr="617.00" rotation="0.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1894.00" ytl="543.00" xbr="1915.00" ybr="555.00" rotation="0.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1983.00" ytl="573.00" xbr="1999.00" ybr="588.00" rotation="0.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="2051.50" ytl="690.50" xbr="2066.50" ybr="702.50" rotation="270.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1842.00" ytl="540.00" xbr="1857.00" ybr="552.00" rotation="0.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1978.00" ytl="546.00" xbr="1990.00" ybr="558.00" rotation="270.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1864.00" ytl="541.00" xbr="1875.00" ybr="552.00" rotation="270.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1983.00" ytl="573.00" xbr="1998.00" ybr="580.00" rotation="0.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1864.50" ytl="678.50" xbr="1875.50" ybr="686.50" rotation="270.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="2038.50" ytl="618.50" xbr="2048.50" ybr="625.50" rotation="270.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1918.85" ytl="581.34" xbr="1930.04" ybr="587.18" rotation="75.96" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1863.00" ytl="658.00" xbr="1874.00" ybr="663.00" rotation="270.00" occluded="0" z_order="0" label="vehicle" source="file" />
+  </image>
+  <image id="45" name="val_000675.jpg" width="3840" height="2160">
+    <box xtl="2010.50" ytl="784.50" xbr="2161.50" ybr="882.50" rotation="270.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="2138.46" ytl="762.76" xbr="2255.57" ybr="848.96" rotation="271.02" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1995.50" ytl="665.50" xbr="2060.50" ybr="711.50" rotation="270.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1825.54" ytl="651.25" xbr="1875.29" ybr="695.81" rotation="87.27" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1879.00" ytl="687.00" xbr="1910.00" ybr="716.00" rotation="0.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1890.03" ytl="675.98" xbr="1919.49" ybr="694.13" rotation="30.96" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1985.00" ytl="602.00" xbr="2007.00" ybr="622.00" rotation="0.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="2010.00" ytl="601.00" xbr="2028.00" ybr="617.00" rotation="0.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1894.00" ytl="543.00" xbr="1918.00" ybr="555.00" rotation="0.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1841.00" ytl="540.00" xbr="1857.00" ybr="551.00" rotation="0.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="2053.50" ytl="695.50" xbr="2066.50" ybr="707.50" rotation="270.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1976.50" ytl="545.50" xbr="1989.50" ybr="557.50" rotation="270.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="2044.50" ytl="709.50" xbr="2059.50" ybr="717.50" rotation="270.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1864.04" ytl="669.12" xbr="1880.98" ybr="676.04" rotation="80.54" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1984.00" ytl="573.00" xbr="1998.00" ybr="580.00" rotation="0.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="2038.50" ytl="620.50" xbr="2049.50" ybr="626.50" rotation="270.00" occluded="0" z_order="0" label="vehicle" source="file" />
+  </image>
+  <image id="46" name="val_000690.jpg" width="3840" height="2160">
+    <box xtl="2012.50" ytl="801.50" xbr="2176.50" ybr="906.50" rotation="270.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="2157.12" ytl="774.10" xbr="2283.34" ybr="878.16" rotation="272.42" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1996.50" ytl="669.50" xbr="2063.50" ybr="717.50" rotation="270.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1831.00" ytl="646.00" xbr="1882.00" ybr="689.00" rotation="270.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1886.00" ytl="675.00" xbr="1914.00" ybr="703.00" rotation="270.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1895.35" ytl="665.25" xbr="1922.67" ybr="682.55" rotation="30.07" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1985.50" ytl="600.50" xbr="2007.50" ybr="621.50" rotation="270.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="2010.00" ytl="601.00" xbr="2030.00" ybr="618.00" rotation="0.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1840.00" ytl="538.00" xbr="1858.00" ybr="550.00" rotation="0.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1904.00" ytl="542.00" xbr="1919.00" ybr="554.00" rotation="0.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="2054.00" ytl="699.00" xbr="2067.00" ybr="712.00" rotation="270.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1977.50" ytl="544.50" xbr="1990.50" ybr="556.50" rotation="270.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1984.00" ytl="573.00" xbr="1999.00" ybr="579.00" rotation="0.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="2039.50" ytl="620.50" xbr="2050.50" ybr="626.50" rotation="270.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1921.50" ytl="577.50" xbr="1931.50" ybr="582.50" rotation="270.00" occluded="0" z_order="0" label="vehicle" source="file" />
+  </image>
+  <image id="47" name="val_000705.jpg" width="3840" height="2160">
+    <box xtl="2012.50" ytl="820.50" xbr="2195.50" ybr="936.50" rotation="270.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="2173.38" ytl="792.72" xbr="2313.47" ybr="906.17" rotation="270.88" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1996.50" ytl="672.50" xbr="2069.50" ybr="722.50" rotation="270.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1829.72" ytl="636.68" xbr="1888.82" ybr="678.16" rotation="85.76" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1892.00" ytl="666.00" xbr="1918.00" ybr="691.00" rotation="0.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1986.00" ytl="600.00" xbr="2011.00" ybr="624.00" rotation="0.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1900.42" ytl="656.17" xbr="1925.58" ybr="672.83" rotation="26.57" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="2012.00" ytl="599.00" xbr="2032.00" ybr="618.00" rotation="0.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1905.00" ytl="541.00" xbr="1922.00" ybr="554.00" rotation="0.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="2056.99" ytl="703.78" xbr="2069.62" ybr="716.42" rotation="333.43" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1977.00" ytl="544.00" xbr="1990.00" ybr="555.00" rotation="270.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1917.00" ytl="571.00" xbr="1936.00" ybr="578.00" rotation="270.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1839.00" ytl="538.00" xbr="1851.00" ybr="549.00" rotation="0.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1985.00" ytl="573.00" xbr="1999.00" ybr="579.00" rotation="0.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="2041.00" ytl="620.00" xbr="2052.00" ybr="627.00" rotation="270.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1922.50" ytl="576.50" xbr="1932.50" ybr="581.50" rotation="270.00" occluded="0" z_order="0" label="vehicle" source="file" />
+  </image>
+  <image id="48" name="val_000720.jpg" width="3840" height="2160">
+    <box xtl="2016.56" ytl="847.08" xbr="2217.02" ybr="975.70" rotation="270.72" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="437.97" ytl="1954.48" xbr="658.35" ybr="2068.18" rotation="305.86" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="2193.35" ytl="817.84" xbr="2345.45" ybr="943.44" rotation="271.12" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1996.00" ytl="679.00" xbr="2073.00" ybr="730.00" rotation="270.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1836.00" ytl="637.00" xbr="1890.00" ybr="675.00" rotation="270.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1897.00" ytl="659.00" xbr="1922.00" ybr="682.00" rotation="0.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1984.00" ytl="601.00" xbr="2010.00" ybr="623.00" rotation="270.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="2012.00" ytl="600.00" xbr="2032.00" ybr="620.00" rotation="270.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1903.21" ytl="648.19" xbr="1926.85" ybr="663.95" rotation="21.25" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="2055.00" ytl="708.00" xbr="2073.00" ybr="722.00" rotation="270.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1977.50" ytl="542.50" xbr="1991.50" ybr="555.50" rotation="270.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1838.00" ytl="538.00" xbr="1850.00" ybr="549.00" rotation="0.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="2005.00" ytl="611.00" xbr="2018.00" ybr="620.00" rotation="270.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1920.50" ytl="572.50" xbr="1934.50" ybr="579.50" rotation="270.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="2042.50" ytl="621.50" xbr="2053.50" ybr="629.50" rotation="270.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1985.00" ytl="574.00" xbr="1999.00" ybr="579.00" rotation="0.00" occluded="0" z_order="0" label="vehicle" source="file" />
+  </image>
+  <image id="49" name="val_000735.jpg" width="3840" height="2160">
+    <box xtl="2018.68" ytl="878.95" xbr="2242.88" ybr="1021.65" rotation="270.75" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="2206.28" ytl="850.83" xbr="2377.18" ybr="978.82" rotation="270.84" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="723.81" ytl="1704.38" xbr="886.21" ybr="1789.83" rotation="312.92" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1996.50" ytl="686.50" xbr="2076.50" ybr="741.50" rotation="270.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1841.50" ytl="634.50" xbr="1890.50" ybr="672.50" rotation="270.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1984.00" ytl="602.00" xbr="2011.00" ybr="627.00" rotation="270.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1901.50" ytl="652.50" xbr="1924.50" ybr="674.50" rotation="270.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="2011.50" ytl="599.50" xbr="2033.50" ybr="620.50" rotation="270.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1905.20" ytl="540.55" xbr="1928.30" ybr="554.41" rotation="4.76" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1905.00" ytl="642.00" xbr="1925.00" ybr="658.00" rotation="0.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="2055.50" ytl="713.50" xbr="2076.50" ybr="725.50" rotation="270.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="2008.50" ytl="611.50" xbr="2022.50" ybr="624.50" rotation="270.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1977.00" ytl="543.00" xbr="1991.00" ybr="556.00" rotation="0.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="2043.50" ytl="623.50" xbr="2055.50" ybr="630.50" rotation="270.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1985.00" ytl="575.00" xbr="1999.00" ybr="581.00" rotation="0.00" occluded="0" z_order="0" label="vehicle" source="file" />
+  </image>
+  <image id="50" name="val_000750.jpg" width="3840" height="2160">
+    <box xtl="2020.76" ytl="915.57" xbr="2275.39" ybr="1075.72" rotation="271.15" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="2237.22" ytl="876.38" xbr="2427.08" ybr="1037.63" rotation="273.37" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="920.88" ytl="1527.82" xbr="1053.68" ybr="1597.22" rotation="308.66" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1998.38" ytl="691.55" xbr="2082.12" ybr="753.00" rotation="272.66" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1844.89" ytl="632.21" xbr="1891.03" ybr="670.75" rotation="87.61" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1983.50" ytl="603.50" xbr="2011.50" ybr="628.50" rotation="270.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1904.00" ytl="646.00" xbr="1926.00" ybr="667.00" rotation="0.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="2014.00" ytl="602.00" xbr="2035.00" ybr="621.00" rotation="270.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1905.30" ytl="635.54" xbr="1927.18" ybr="649.53" rotation="9.46" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="2010.00" ytl="614.00" xbr="2027.00" ybr="628.00" rotation="0.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1913.00" ytl="542.00" xbr="1929.00" ybr="556.00" rotation="0.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1915.70" ytl="568.72" xbr="1935.80" ybr="576.78" rotation="45.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1976.50" ytl="543.50" xbr="1989.50" ybr="555.50" rotation="270.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1892.00" ytl="547.00" xbr="1904.00" ybr="553.00" rotation="0.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="2045.00" ytl="626.00" xbr="2057.00" ybr="632.00" rotation="270.00" occluded="0" z_order="0" label="vehicle" source="file" />
+  </image>
+  <image id="51" name="val_000765.jpg" width="3840" height="2160">
+    <box xtl="2020.29" ytl="965.18" xbr="2311.72" ybr="1138.70" rotation="88.44" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="2258.60" ytl="921.79" xbr="2472.74" ybr="1088.19" rotation="271.65" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1996.33" ytl="700.65" xbr="2086.83" ybr="761.93" rotation="271.43" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1082.04" ytl="1407.03" xbr="1157.06" ybr="1473.29" rotation="335.38" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1850.50" ytl="631.50" xbr="1892.50" ybr="666.50" rotation="270.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1983.00" ytl="605.00" xbr="2013.00" ybr="629.00" rotation="270.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="2012.50" ytl="602.50" xbr="2036.50" ybr="623.50" rotation="270.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1908.00" ytl="640.00" xbr="1929.00" ybr="660.00" rotation="0.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1907.15" ytl="629.77" xbr="1926.71" ybr="645.02" rotation="353.66" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1915.00" ytl="542.00" xbr="1932.00" ybr="556.00" rotation="0.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="2015.00" ytl="616.00" xbr="2030.00" ybr="630.00" rotation="0.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1976.50" ytl="543.50" xbr="1989.50" ybr="555.50" rotation="270.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="2006.00" ytl="619.00" xbr="2019.00" ybr="626.00" rotation="270.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="2046.50" ytl="627.50" xbr="2058.50" ybr="634.50" rotation="270.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1924.00" ytl="572.00" xbr="1934.00" ybr="580.00" rotation="270.00" occluded="0" z_order="0" label="vehicle" source="file" />
+  </image>
+  <image id="52" name="val_000780.jpg" width="3840" height="2160">
+    <box xtl="682.68" ytl="1898.19" xbr="1329.70" ybr="2160.73" rotation="359.85" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="2023.50" ytl="1018.50" xbr="2369.50" ybr="1225.50" rotation="270.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="2296.26" ytl="967.49" xbr="2532.94" ybr="1161.71" rotation="271.61" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1996.58" ytl="709.25" xbr="2092.12" ybr="772.35" rotation="271.30" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1176.42" ytl="1316.70" xbr="1234.86" ybr="1360.12" rotation="68.55" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1854.50" ytl="628.50" xbr="1896.50" ybr="661.50" rotation="270.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1983.50" ytl="606.50" xbr="2013.50" ybr="631.50" rotation="270.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="2012.00" ytl="602.00" xbr="2038.00" ybr="624.00" rotation="270.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1910.00" ytl="634.00" xbr="1930.00" ybr="653.00" rotation="0.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1908.32" ytl="624.52" xbr="1926.95" ybr="637.56" rotation="349.38" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="2018.00" ytl="618.00" xbr="2032.00" ybr="632.00" rotation="270.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1920.00" ytl="542.00" xbr="1934.00" ybr="556.00" rotation="270.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="2007.00" ytl="619.00" xbr="2023.00" ybr="629.00" rotation="270.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1978.00" ytl="543.00" xbr="1990.00" ybr="555.00" rotation="270.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="2047.50" ytl="630.50" xbr="2061.50" ybr="637.50" rotation="270.00" occluded="0" z_order="0" label="vehicle" source="file" />
+  </image>
+  <image id="53" name="val_000795.jpg" width="3840" height="2160">
+    <box xtl="773.75" ytl="1503.05" xbr="1690.76" ybr="2049.43" rotation="289.06" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="2022.45" ytl="1082.91" xbr="2448.94" ybr="1338.53" rotation="271.85" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="2333.30" ytl="1017.39" xbr="2610.02" ybr="1239.61" rotation="271.32" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1998.50" ytl="717.50" xbr="2098.50" ybr="782.50" rotation="270.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1245.54" ytl="1219.12" xbr="1323.92" ybr="1263.99" rotation="274.40" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1859.50" ytl="625.50" xbr="1898.50" ybr="657.50" rotation="270.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1985.00" ytl="607.00" xbr="2015.00" ybr="633.00" rotation="270.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="2015.50" ytl="599.50" xbr="2037.50" ybr="620.50" rotation="270.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1979.41" ytl="596.75" xbr="2005.35" ybr="613.65" rotation="326.98" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="2011.00" ytl="617.00" xbr="2034.00" ybr="633.00" rotation="0.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1912.00" ytl="629.00" xbr="1931.00" ybr="647.00" rotation="0.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1910.24" ytl="618.67" xbr="1927.16" ybr="631.53" rotation="347.91" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1977.00" ytl="543.00" xbr="1990.00" ybr="555.00" rotation="0.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="2050.00" ytl="631.00" xbr="2063.00" ybr="638.00" rotation="270.00" occluded="0" z_order="0" label="vehicle" source="file" />
+  </image>
+  <image id="54" name="val_000810.jpg" width="3840" height="2160">
+    <box xtl="1236.10" ytl="1197.21" xbr="1716.98" ybr="1581.48" rotation="89.43" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="2022.71" ytl="1183.52" xbr="2565.36" ybr="1507.25" rotation="87.82" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="2372.73" ytl="1077.75" xbr="2708.25" ybr="1349.15" rotation="271.51" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1999.81" ytl="727.09" xbr="2107.42" ybr="796.27" rotation="88.90" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1862.00" ytl="621.00" xbr="1901.00" ybr="654.00" rotation="270.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1985.50" ytl="608.50" xbr="2015.50" ybr="633.50" rotation="270.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="2014.50" ytl="598.50" xbr="2038.50" ybr="619.50" rotation="270.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="2012.00" ytl="617.00" xbr="2036.00" ybr="635.00" rotation="0.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1981.10" ytl="595.70" xbr="2006.37" ybr="612.68" rotation="332.24" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1912.00" ytl="623.00" xbr="1931.00" ybr="640.00" rotation="0.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1910.56" ytl="613.80" xbr="1927.32" ybr="625.72" rotation="345.96" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1976.50" ytl="542.50" xbr="1989.50" ybr="554.50" rotation="270.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1355.82" ytl="1141.64" xbr="1369.78" ybr="1150.55" rotation="288.43" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="2050.00" ytl="630.00" xbr="2063.00" ybr="639.00" rotation="270.00" occluded="0" z_order="0" label="vehicle" source="file" />
+  </image>
+  <image id="55" name="val_000825.jpg" width="3840" height="2160">
+    <box xtl="1989.84" ytl="1350.74" xbr="2768.32" ybr="1761.99" rotation="78.01" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="2425.16" ytl="1085.72" xbr="2747.66" ybr="1394.90" rotation="322.55" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1437.00" ytl="1047.00" xbr="1762.00" ybr="1316.00" rotation="270.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="2539.07" ytl="1269.44" xbr="2827.04" ybr="1507.69" rotation="271.64" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="2001.59" ytl="736.65" xbr="2117.72" ybr="811.79" rotation="271.53" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1370.56" ytl="1111.73" xbr="1416.62" ybr="1144.88" rotation="65.77" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1865.50" ytl="617.50" xbr="1901.50" ybr="650.50" rotation="270.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1985.00" ytl="610.00" xbr="2016.00" ybr="635.00" rotation="270.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="2011.50" ytl="600.50" xbr="2039.50" ybr="621.50" rotation="270.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1977.72" ytl="596.03" xbr="2004.84" ybr="615.93" rotation="320.53" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="2014.00" ytl="620.00" xbr="2036.00" ybr="637.00" rotation="0.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1913.00" ytl="619.00" xbr="1931.00" ybr="636.00" rotation="0.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1912.57" ytl="608.95" xbr="1927.89" ybr="620.61" rotation="354.29" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1975.00" ytl="542.00" xbr="1988.00" ybr="554.00" rotation="0.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1859.50" ytl="631.50" xbr="1872.50" ybr="637.50" rotation="270.00" occluded="0" z_order="0" label="vehicle" source="file" />
+  </image>
+  <image id="56" name="val_000840.jpg" width="3840" height="2160">
+    <box xtl="1955.79" ytl="1566.07" xbr="2929.68" ybr="2097.55" rotation="62.42" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="2499.50" ytl="1274.50" xbr="3029.50" ybr="1709.50" rotation="270.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1553.01" ytl="954.28" xbr="1793.39" ybr="1159.49" rotation="89.31" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="2002.31" ytl="750.63" xbr="2128.89" ybr="829.75" rotation="89.03" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1417.00" ytl="1070.00" xbr="1461.00" ybr="1102.00" rotation="270.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1867.50" ytl="616.50" xbr="1904.50" ybr="646.50" rotation="270.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1986.00" ytl="612.00" xbr="2017.00" ybr="637.00" rotation="270.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="2011.00" ytl="601.00" xbr="2039.00" ybr="623.00" rotation="270.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1981.50" ytl="600.50" xbr="2006.50" ybr="622.50" rotation="270.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="2016.00" ytl="624.00" xbr="2037.00" ybr="640.00" rotation="0.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1914.00" ytl="615.00" xbr="1931.00" ybr="631.00" rotation="0.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1885.00" ytl="538.00" xbr="1901.00" ybr="550.00" rotation="0.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1974.50" ytl="541.50" xbr="1988.50" ybr="554.50" rotation="270.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1914.00" ytl="606.00" xbr="1928.00" ybr="618.00" rotation="0.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="2052.00" ytl="635.00" xbr="2066.00" ybr="643.00" rotation="270.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1860.50" ytl="630.50" xbr="1872.50" ybr="637.50" rotation="270.00" occluded="0" z_order="0" label="vehicle" source="file" />
+  </image>
+  <image id="57" name="val_000855.jpg" width="3840" height="2160">
+    <box xtl="2537.10" ytl="1483.79" xbr="3419.24" ybr="1984.71" rotation="70.73" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="2306.00" ytl="1603.00" xbr="2974.00" ybr="2163.00" rotation="0.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1629.00" ytl="890.00" xbr="1819.00" ybr="1056.00" rotation="270.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="2005.73" ytl="765.79" xbr="2141.30" ybr="851.95" rotation="270.65" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1452.87" ytl="1034.87" xbr="1492.15" ybr="1063.06" rotation="280.30" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1871.00" ytl="615.00" xbr="1907.00" ybr="643.00" rotation="270.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1986.00" ytl="614.00" xbr="2018.00" ybr="640.00" rotation="270.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="2011.50" ytl="602.50" xbr="2042.50" ybr="624.50" rotation="270.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1981.50" ytl="601.50" xbr="2007.50" ybr="622.50" rotation="270.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="2018.00" ytl="626.00" xbr="2039.00" ybr="643.00" rotation="0.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="2013.86" ytl="622.72" xbr="2036.76" ybr="636.20" rotation="326.31" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1916.00" ytl="611.00" xbr="1932.00" ybr="627.00" rotation="270.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1975.00" ytl="542.00" xbr="1989.00" ybr="555.00" rotation="0.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1923.98" ytl="546.42" xbr="1941.42" ybr="556.13" rotation="9.46" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1888.00" ytl="538.00" xbr="1902.00" ybr="550.00" rotation="0.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1915.00" ytl="601.00" xbr="1929.00" ybr="612.00" rotation="0.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="2052.50" ytl="636.50" xbr="2067.50" ybr="644.50" rotation="270.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1862.50" ytl="630.50" xbr="1873.50" ybr="636.50" rotation="270.00" occluded="0" z_order="0" label="vehicle" source="file" />
+  </image>
+  <image id="58" name="val_000870.jpg" width="3840" height="2160">
+    <box xtl="2831.84" ytl="1594.81" xbr="3678.32" ybr="2160.14" rotation="0.28" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1681.78" ytl="841.58" xbr="1838.76" ybr="981.57" rotation="88.09" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="2009.81" ytl="782.82" xbr="2156.38" ybr="875.92" rotation="270.62" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="2658.90" ytl="2127.00" xbr="2870.90" ybr="2161.78" rotation="359.39" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1492.50" ytl="1001.50" xbr="1529.50" ybr="1029.50" rotation="270.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1875.50" ytl="612.50" xbr="1909.50" ybr="639.50" rotation="270.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1987.50" ytl="615.50" xbr="2019.50" ybr="642.50" rotation="270.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="2012.11" ytl="601.70" xbr="2043.75" ybr="625.72" rotation="86.99" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1981.00" ytl="602.00" xbr="2009.00" ybr="624.00" rotation="270.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="2019.00" ytl="627.00" xbr="2042.00" ybr="646.00" rotation="0.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1917.00" ytl="608.00" xbr="1933.00" ybr="623.00" rotation="0.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1976.00" ytl="541.00" xbr="1989.00" ybr="554.00" rotation="270.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1927.00" ytl="547.00" xbr="1943.00" ybr="557.00" rotation="0.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1846.00" ytl="534.00" xbr="1860.00" ybr="545.00" rotation="0.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1917.00" ytl="598.00" xbr="1930.00" ybr="609.00" rotation="0.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="2054.63" ytl="636.79" xbr="2069.53" ybr="645.85" rotation="277.13" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1891.00" ytl="538.00" xbr="1903.00" ybr="549.00" rotation="0.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1864.00" ytl="629.00" xbr="1875.00" ybr="636.00" rotation="270.00" occluded="0" z_order="0" label="vehicle" source="file" />
+  </image>
+  <image id="59" name="val_000885.jpg" width="3840" height="2160">
+    <box xtl="3149.00" ytl="1977.56" xbr="3831.90" ybr="2168.48" rotation="1.39" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="2011.37" ytl="802.34" xbr="2172.93" ybr="903.42" rotation="270.57" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1720.50" ytl="809.50" xbr="1856.50" ybr="928.50" rotation="270.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1520.50" ytl="967.50" xbr="1566.50" ybr="994.50" rotation="270.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1986.50" ytl="617.50" xbr="2020.50" ybr="644.50" rotation="270.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1878.00" ytl="611.00" xbr="1910.00" ybr="637.00" rotation="270.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="2011.31" ytl="603.31" xbr="2044.62" ybr="627.11" rotation="82.41" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1978.50" ytl="601.50" xbr="2009.50" ybr="625.50" rotation="270.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="2021.00" ytl="629.00" xbr="2043.00" ybr="649.00" rotation="0.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1918.00" ytl="604.00" xbr="1933.00" ybr="619.00" rotation="270.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1976.00" ytl="541.00" xbr="1989.00" ybr="554.00" rotation="270.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1957.00" ytl="541.00" xbr="1971.00" ybr="552.00" rotation="0.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1893.00" ytl="537.00" xbr="1905.00" ybr="549.00" rotation="270.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1917.61" ytl="592.78" xbr="1929.87" ybr="604.50" rotation="353.66" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="2056.00" ytl="639.00" xbr="2071.00" ybr="648.00" rotation="270.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1864.00" ytl="627.00" xbr="1875.00" ybr="634.00" rotation="270.00" occluded="0" z_order="0" label="vehicle" source="file" />
+  </image>
+  <image id="60" name="val_000900.jpg" width="3840" height="2160">
+    <box xtl="2013.28" ytl="826.66" xbr="2194.41" ybr="938.82" rotation="271.01" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1750.00" ytl="782.00" xbr="1869.00" ybr="885.00" rotation="270.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1987.00" ytl="620.00" xbr="2022.00" ybr="647.00" rotation="270.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1880.00" ytl="608.00" xbr="1913.00" ybr="635.00" rotation="270.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="2011.64" ytl="604.95" xbr="2046.36" ybr="629.12" rotation="85.24" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1978.50" ytl="602.50" xbr="2011.50" ybr="626.50" rotation="270.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1551.00" ytl="952.00" xbr="1583.00" ybr="972.00" rotation="270.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="2025.00" ytl="635.00" xbr="2045.00" ybr="653.00" rotation="0.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="2022.62" ytl="630.98" xbr="2042.28" ybr="642.73" rotation="341.57" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1919.00" ytl="601.00" xbr="1934.00" ybr="615.00" rotation="0.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1895.00" ytl="537.00" xbr="1908.00" ybr="549.00" rotation="0.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1976.00" ytl="541.00" xbr="1988.00" ybr="553.00" rotation="270.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="2058.50" ytl="641.50" xbr="2072.50" ybr="650.50" rotation="270.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1919.00" ytl="590.00" xbr="1930.00" ybr="600.00" rotation="0.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1865.00" ytl="625.00" xbr="1876.00" ybr="632.00" rotation="270.00" occluded="0" z_order="0" label="vehicle" source="file" />
+  </image>
+  <image id="61" name="val_000915.jpg" width="3840" height="2160">
+    <box xtl="2015.50" ytl="853.50" xbr="2216.50" ybr="977.50" rotation="270.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1772.01" ytl="756.98" xbr="1878.91" ybr="849.92" rotation="87.95" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1987.50" ytl="621.50" xbr="2021.50" ybr="648.50" rotation="270.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="2011.78" ytl="606.16" xbr="2047.48" ybr="631.12" rotation="86.63" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1978.50" ytl="602.50" xbr="2013.50" ybr="626.50" rotation="270.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1882.50" ytl="605.50" xbr="1913.50" ybr="631.50" rotation="270.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1573.50" ytl="926.50" xbr="1603.50" ybr="947.50" rotation="270.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="2025.00" ytl="635.00" xbr="2047.00" ybr="655.00" rotation="270.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1918.65" ytl="596.86" xbr="1933.69" ybr="610.60" rotation="354.29" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1897.00" ytl="537.00" xbr="1911.00" ybr="549.00" rotation="0.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1975.00" ytl="541.00" xbr="1987.00" ybr="553.00" rotation="270.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="2059.50" ytl="644.50" xbr="2074.50" ybr="652.50" rotation="270.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1919.00" ytl="585.00" xbr="1930.00" ybr="595.00" rotation="0.00" occluded="0" z_order="0" label="vehicle" source="file" />
+    <box xtl="1865.00" ytl="623.00" xbr="1876.00" ybr="630.00" rotation="270.00" occluded="0" z_order="0" label="vehicle" source="file" />
+  </image>
+</annotations>
