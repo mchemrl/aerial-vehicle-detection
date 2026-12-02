@@ -1,1 +1,1 @@
-'''step 3: train and run the small detector. not implemented yet.'''
+'''step 3: the small detector. model, training data, training and tiled inference.'''
