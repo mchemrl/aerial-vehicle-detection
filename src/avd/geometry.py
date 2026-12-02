@@ -8,18 +8,23 @@ def corners(box: list[float]) -> np.ndarray:
     return cv2.boxPoints(((cx, cy), (length, width), angle))
 
 
+def from_corners(points: np.ndarray) -> list[float]:
+    '''min area rectangle around points, with the long side as length.'''
+    (cx, cy), (w, h), angle = cv2.minAreaRect(points.astype(np.float32))
+    if h > w:
+        w, h, angle = h, w, angle + 90
+    return [float(cx), float(cy), float(w), float(h), float((angle + 90) % 180 - 90)]
+
+
 def from_mask(mask: np.ndarray) -> list[float] | None:
     '''min area rectangle around the largest blob of a binary mask.'''
     contours, _ = cv2.findContours(mask.astype(np.uint8), cv2.RETR_EXTERNAL,
                                    cv2.CHAIN_APPROX_SIMPLE)
     if not contours:
         return None
-    (cx, cy), (w, h), angle = cv2.minAreaRect(max(contours, key=cv2.contourArea))
-    if h > w:
-        w, h, angle = h, w, angle + 90
-    angle = (angle + 90) % 180 - 90
+    cx, cy, length, width, angle = from_corners(max(contours, key=cv2.contourArea))
     # contours go through pixel centers, so each side is one pixel short
-    return [float(cx) + 0.5, float(cy) + 0.5, float(w) + 1, float(h) + 1, float(angle)]
+    return [cx + 0.5, cy + 0.5, length + 1, width + 1, angle]
 
 
 def intersection(a: list[float], b: list[float]) -> float:

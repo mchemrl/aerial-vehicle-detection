@@ -1,4 +1,4 @@
-'''sample frames from videos and assign train/val/eval splits.'''
+'''sample frames from videos. the split of a frame is the role of its video.'''
 import csv
 from pathlib import Path
 
@@ -18,24 +18,13 @@ def sample_indices(n_frames: int, video_fps: float, target_fps: float) -> list[i
     return indices
 
 
-def assign_split(t: float, duration: float, val_fraction: float, gap_s: float) -> str | None:
-    '''time-block split. returns None for frames inside the gap.'''
-    val_start = duration * (1 - val_fraction)
-    if t >= val_start:
-        return 'val'
-    if t >= val_start - gap_s:
-        return None
-    return 'train'
-
-
 def extract_video(name: str, path: Path, role: str, out_dir: Path, cfg: dict) -> list[dict]:
     cap = cv2.VideoCapture(str(path))
     if not cap.isOpened():
         raise FileNotFoundError(f'cannot open video: {path}')
     fps = cap.get(cv2.CAP_PROP_FPS)
     n_frames = int(cap.get(cv2.CAP_PROP_FRAME_COUNT))
-    duration = n_frames / fps
-    target_fps = cfg['eval_fps'] if role == 'eval' else cfg['train_fps']
+    target_fps = cfg[f'{role}_fps']
     wanted = set(sample_indices(n_frames, fps, target_fps))
     clip_dir = out_dir / name
     clip_dir.mkdir(parents=True, exist_ok=True)
@@ -50,10 +39,6 @@ def extract_video(name: str, path: Path, role: str, out_dir: Path, cfg: dict) ->
         if i not in wanted:
             continue
         t = i / fps
-        split = 'eval' if role == 'eval' else assign_split(
-            t, duration, cfg['val_fraction'], cfg['val_gap_s'])
-        if split is None:
-            continue
         ok, frame = cap.retrieve()
         if not ok:
             raise RuntimeError(f'failed to decode frame {i} of {path}')
@@ -62,7 +47,7 @@ def extract_video(name: str, path: Path, role: str, out_dir: Path, cfg: dict) ->
             raise OSError(f'failed to write {out}')
         height, width = frame.shape[:2]
         rows.append({'path': out.relative_to(out_dir).as_posix(), 'clip': name,
-                     'split': split, 'frame': i, 'time_s': round(t, 4),
+                     'split': role, 'frame': i, 'time_s': round(t, 4),
                      'video_fps': round(fps, 4), 'width': width, 'height': height})
     cap.release()
     return rows

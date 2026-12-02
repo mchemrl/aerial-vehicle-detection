@@ -130,17 +130,13 @@ def export_train(rows: list[dict], frames_dir: Path, cache: Cache, cfg: dict) ->
         records.append(frame_record(row, boxes))
     write_json(out_dir / 'train_val.json', cfg, records)
     cvat_dir.mkdir(parents=True, exist_ok=True)
-    for split in ('train', 'val'):
-        part = [r for r in records if r['split'] == split]
-        if not part:
-            continue
-        cvat.write_images(out_dir / 'cvat' / f'{split}.xml', part)
-        archive = cvat_dir / f'{split}_images.zip'
-        with zipfile.ZipFile(archive, 'w', zipfile.ZIP_STORED) as z:
-            for r in part:
-                z.write(frames_dir / r['path'], Path(r['path']).name)
-        print(f'{split}: {len(part)} frames, {sum(len(r["boxes"]) for r in part)} boxes, '
-              f'{archive} is {archive.stat().st_size / 1e6:.0f} mb')
+    cvat.write_images(out_dir / 'cvat' / 'train.xml', records)
+    archive = cvat_dir / 'train_images.zip'
+    with zipfile.ZipFile(archive, 'w', zipfile.ZIP_STORED) as z:
+        for r in records:
+            z.write(frames_dir / r['path'], Path(r['path']).name)
+    print(f'train: {len(records)} frames, {sum(len(r["boxes"]) for r in records)} boxes, '
+          f'{archive} is {archive.stat().st_size / 1e6:.0f} mb')
 
 
 def export_eval(clips: dict, cache: Cache, cfg: dict) -> None:
@@ -199,7 +195,7 @@ def label_all(config: dict, limit: int | None = None, overwrite: bool = False,
     if missing:
         raise FileNotFoundError(f'{len(missing)} frames missing, e.g. {missing[0]}')
 
-    train = [r for r in rows if r['split'] in ('train', 'val')]
+    train = [r for r in rows if r['split'] == 'train']
     clips = {}
     for name in dict.fromkeys(r['clip'] for r in rows if r['split'] == 'eval'):
         clip_rows = [r for r in rows if r['clip'] == name]

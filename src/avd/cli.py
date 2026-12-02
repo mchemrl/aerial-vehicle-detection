@@ -23,6 +23,9 @@ def main(argv: list[str] | None = None) -> None:
     label.add_argument('--overwrite', action='store_true', help='replace existing raw labels')
     label.add_argument('--weights', type=Path, help='local sam 3.1 weights file')
     label.add_argument('--device', default='0', help='gpu index or cpu')
+    evaluate = commands.add_parser('evaluate', help='score the final detector on the eval clip')
+    evaluate.add_argument('--weights', type=Path, required=True, help='final model weights')
+    evaluate.add_argument('--device', default='0', help='gpu index or cpu')
     args = parser.parse_args(argv)
 
     config = yaml.safe_load(args.config.read_text())
@@ -36,6 +39,12 @@ def main(argv: list[str] | None = None) -> None:
             parser.error('--limit must be at least 1')
         try:
             label_all(config, args.limit, args.overwrite, args.weights, args.device)
+        except (OSError, ValueError, RuntimeError) as error:
+            parser.exit(1, f'error: {error}\n')
+    elif args.command == 'evaluate':
+        from avd.evaluate.run import evaluate_all  # loads torch, so only here
+        try:
+            print(f'summary: {evaluate_all(config, args.weights, args.device)}')
         except (OSError, ValueError, RuntimeError) as error:
             parser.exit(1, f'error: {error}\n')
     elif args.command == 'bands':
