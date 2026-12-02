@@ -1,0 +1,49 @@
+videos_dir: data/videos
+frames_dir: data/frames
+
+videos:
+  train_a: {file: train_a.mp4, role: train, pexels_id: 8968356}
+  train_b: {file: train_b.mp4, role: train, pexels_id: 5382494}
+  train_c: {file: train_c.mp4, role: train, pexels_id: 8457857}
+  train_d: {file: train_d.mp4, role: train, pexels_id: 3405804}
+  eval: {file: eval.mp4, role: eval, pexels_id: 32179597}
+
+frames:
+  train_fps: 2.0                     
+  eval_fps: 30.0                     
+
+distance:                            
+  hfov_deg: 70.0                     
+  car_length_m: 4.5
+  bands_m: [[0, 200], [200, 400]]
+
+label:                             
+  weights_repo: facebook/sam3.1
+  weights_file: sam3.1_multiplex.pt
+  prompts: [car, truck, bus, van, motorcycle]
+  cache_conf: 0.15                   
+  conf: 0.35                        
+  eval_fps: 10.0                    
+  cache_dir: data/label_cache
+  preview_dir: data/label_preview
+  cvat_dir: data/cvat
+  out_dir: labels/raw
+
+detect:                             
+  labels: labels/processed/train.xml
+  dataset_dir: work/ds              
+  runs_dir: work/train
+  weights: weights/detector.pt       
+  pretrained: weights/yolo26n.pt     
+  long_side: 1920                    
+  epochs: 50                         
+  degrees: 180.0                     
+  threshold: 0.17                    
+  min_conf: 0.01                     
+
+evaluate:                            
+  labels: labels/processed/eval.xml
+  results_dir: results
+  zoom: 0.7                        
+  match_iou: 0.3                    
+  ap_iou: 0.5                       
