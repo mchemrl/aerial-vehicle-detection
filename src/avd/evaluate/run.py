@@ -1,4 +1,7 @@
-'''score the final detector on the eval clip, as filmed and zoomed out, and save the results.'''
+'''score the final detector on the eval clip, as filmed and zoomed out, and save the results.
+
+settings: DEFAULTS below, overridden by the `evaluate` block of configs/default.yaml.
+'''
 import copy
 import csv
 import json
@@ -10,20 +13,28 @@ import cv2
 import numpy as np
 from matplotlib.figure import Figure
 
+from avd.detect.detector import load_image, predict, settings
 from avd.evaluate import metrics
 from avd.evaluate.distance import focal_length_px
-from avd.geometry import corners, covered, from_corners, overlap
+from avd.geometry import corners, overlap
+from avd.label.cvat import read_box
 
-GREEN, RED, YELLOW = (0, 220, 0), (0, 0, 255), (0, 200, 255)
+DEFAULTS = {
+    'match_iou': 0.3,            # rotated iou for detection rate, precision, false alarms, first detection
+    'ap_iou': 0.5,               # rotated iou for map
+    'pad_value': 114,            # grey border of the zoomed-out copy
+    'distance_bin_m': 25,
+    'example_frames': 4,
+}
+
+# bgr. labels first, predictions on top
+GREEN, RED, ORANGE, YELLOW = (0, 220, 0), (0, 0, 255), (0, 140, 255), (0, 255, 255)
+LEGEND = (('hit', GREEN), ('false alarm', RED), ('found, box off', ORANGE), ('missed', YELLOW))
 
 
-def from_cvat(node: ET.Element) -> list[float]:
-    '''cvat box (unrotated corners + clockwise rotation) as [cx, cy, length, width, angle].'''
-    x1, y1, x2, y2 = (float(node.get(k)) for k in ('xtl', 'ytl', 'xbr', 'ybr'))
-    w, h, rot = x2 - x1, y2 - y1, float(node.get('rotation', 0))
-    if w < h:
-        w, h, rot = h, w, rot + 90
-    return [(x1 + x2) / 2, (y1 + y2) / 2, w, h, (rot + 90) % 180 - 90]
+def eval_settings(config: dict) -> dict:
+    '''DEFAULTS with the evaluate block of the config on top.'''
+    return DEFAULTS | config['evaluate']
 
 
 def read_tracks(path: Path) -> dict[int, list[tuple[int, list[float]]]]:
@@ -33,13 +44,13 @@ def read_tracks(path: Path) -> dict[int, list[tuple[int, list[float]]]]:
         for node in track.findall('box'):
             if node.get('outside') == '0':
                 frames.setdefault(int(node.get('frame')), []).append(
-                    (int(track.get('id')), from_cvat(node)))
+                    (int(track.get('id')), read_box(node)))
     return frames
 
 
 def load_frames(config: dict) -> tuple[list[dict], float]:
     '''eval frames with boxes at the scale the model runs at, and the video fps.'''
-    cfg = config['evaluate']
+    cfg, long_side = eval_settings(config), config['detect']['long_side']
     frames_dir = Path(config['frames_dir'])
     with (frames_dir / 'manifest.csv').open(newline='') as f:
         rows = [r for r in csv.DictReader(f) if r['split'] == 'eval']
@@ -49,7 +60,7 @@ def load_frames(config: dict) -> tuple[list[dict], float]:
     frames = []
     for row in rows:
         w, h = int(row['width']), int(row['height'])
-        scale = min(1.0, cfg['long_side'] / max(w, h))
+        scale = min(1.0, long_side / max(w, h))
         found = tracks.get(int(row['frame']), [])
         boxes = np.array([[b[0] * scale, b[1] * scale, b[2] * scale, b[3] * scale, b[4]]
                           for _, b in found]).reshape(-1, 5)
@@ -68,13 +79,8 @@ def zoom_out(frame: dict, zoom: float, size: tuple[int, int]) -> dict:
 
 
 def read_image(frame: dict, zoom: float, pad: int) -> np.ndarray:
-    image = cv2.imread(str(frame['path']))
-    if image is None:
-        raise OSError(f'cannot read {frame["path"]}')
-    if frame['scale'] < 1:
-        h, w = image.shape[:2]
-        image = cv2.resize(image, (round(w * frame['scale']), round(h * frame['scale'])),
-                           interpolation=cv2.INTER_AREA)
+    '''frame at the detector's scale, shrunk by zoom onto a canvas of pad when zoom < 1.'''
+    image = load_image(frame['path'], frame['scale'])
     if zoom == 1:
         return image
     h, w = image.shape[:2]
@@ -85,53 +91,13 @@ def read_image(frame: dict, zoom: float, pad: int) -> np.ndarray:
     return canvas
 
 
-def to_boxes(result) -> np.ndarray:
-    if result.obb is None or len(result.obb) == 0:
-        return np.zeros((0, 6))
-    points = result.obb.xyxyxyxy.cpu().numpy()
-    conf = result.obb.conf.cpu().numpy()
-    return np.array([[*from_corners(p), c] for p, c in zip(points, conf)]).reshape(-1, 6)
-
-
-def nms(boxes: np.ndarray, iou: float) -> np.ndarray:
-    keep: list[int] = []
-    for i in np.argsort(-boxes[:, 5]):
-        if all(overlap(boxes[i], boxes[j]) <= iou for j in keep):
-            keep.append(i)
-    return boxes[keep]
-
-
-def predict(model, image: np.ndarray, infer: dict, cfg: dict, device) -> np.ndarray:
-    '''640 tiles, plus one full-frame pass for large vehicles when the choice says so.'''
-    args = dict(imgsz=cfg['tile'], iou=infer['merge_iou'], conf=cfg['min_conf'],
-                device=device, verbose=False)
-    if infer['half'] and device != 'cpu':
-        args['quantize'] = 16
-    tiles = to_boxes(model.predict(image, tile=cfg['tile'], tile_overlap=infer['overlap'],
-                                   **args)[0])
-    if infer['passes'] == 'tiles':
-        return tiles
-    s = cfg['tile'] / max(image.shape[:2])
-    small = cv2.resize(image, (round(image.shape[1] * s), round(image.shape[0] * s)),
-                       interpolation=cv2.INTER_AREA)
-    full = to_boxes(model.predict(small, tile=False, **args)[0])
-    full[:, :4] /= s
-    # large full-frame boxes replace the smaller tile pieces lying mostly inside them
-    full = full[full[:, 2] >= cfg['full_min_px']]
-    anchors = full[full[:, 5] >= cfg['full_priority_conf']]
-    tiles = [t for t in tiles if not any(t[2] * t[3] < a[2] * a[3]
-                                         and covered(t, a) >= cfg['full_cover'] for a in anchors)]
-    return nms(np.array(tiles + list(full)).reshape(-1, 6), infer['merge_iou'])
-
-
-def efficiency(model, weights: Path, infer: dict, cfg: dict, size: tuple[int, int],
-               ms: list[float], device) -> dict:
+def efficiency(model, weights: Path, cfg: dict, size: tuple[int, int], ms: list[float], device) -> dict:
+    '''size and speed. cfg: the detect settings. ms: measured time per frame.'''
     import torch
     from ultralytics.data.utils import tile_windows
     from ultralytics.utils.torch_utils import get_flops
 
-    passes = len(tile_windows((size[1], size[0]), cfg['tile'], infer['overlap']))
-    passes += 0 if infer['passes'] == 'tiles' else 1
+    passes = len(tile_windows((size[1], size[0]), cfg['tile'], cfg['overlap']))
     fused = copy.deepcopy(model.model).eval().fuse(verbose=False)
     return {'parameters': sum(p.numel() for p in model.model.parameters()),
             'parameters_fused': sum(p.numel() for p in fused.parameters()),
@@ -139,21 +105,23 @@ def efficiency(model, weights: Path, infer: dict, cfg: dict, size: tuple[int, in
             'model_passes_per_frame': passes,
             'gflops_per_frame': get_flops(fused, cfg['tile']) * passes,
             'ms_per_frame': float(np.median(ms)), 'fps': 1000 / float(np.median(ms)),
-            'frame_size': f'{size[0]}x{size[1]}', 'fp16': bool(infer['half']),
+            'frame_size': f'{size[0]}x{size[1]}', 'fp16': bool(cfg['half']),
             'device': torch.cuda.get_device_name(0) if device != 'cpu' else 'cpu'}
 
 
-def run_model(model, frames: list[dict], zoom: float, infer: dict, cfg: dict,
+def run_model(model, frames: list[dict], zoom: float, config: dict,
               device) -> tuple[list[np.ndarray], list[float]]:
+    '''predictions of every frame and the time each took (inference and merging, not reading).'''
     import torch
 
+    cfg, pad = settings(config), eval_settings(config)['pad_value']
     preds, ms = [], []
     for n, frame in enumerate(frames, 1):
-        image = read_image(frame, zoom, cfg['pad_value'])
+        image = read_image(frame, zoom, pad)
         if device != 'cpu':
             torch.cuda.synchronize()
         start = time.perf_counter()
-        preds.append(predict(model, image, infer, cfg, device))
+        preds.append(predict(model, image, cfg, device))
         if device != 'cpu':
             torch.cuda.synchronize()
         ms.append((time.perf_counter() - start) * 1000)
@@ -191,48 +159,62 @@ def plot_distance(rows: list[dict], path: Path, title: str) -> None:
 
 def draw_examples(sc: dict, frames: list[dict], zoom: float, thr: float, cfg: dict,
                   folder: Path) -> None:
-    '''green: hit, red: false alarm, yellow: missed vehicle within 400 m.'''
+    '''predictions above thr and missed vehicles within 400 m, see LEGEND.
+
+    a missed vehicle is orange when a false alarm overlaps it: the model found it, but the box is
+    too far off to count at the match iou. yellow: nothing found there.
+    '''
     folder.mkdir(parents=True, exist_ok=True)
     picks = np.linspace(0, len(frames) - 1, cfg['example_frames']).round().astype(int)
     p, g = sc['pred'], sc['gt']
+
+    def draw(image, box, color):
+        cv2.polylines(image, [corners(box).round().astype(np.int32)], True, color, 2)
+
     for k in sorted(set(picks.tolist())):
         image = read_image(frames[k], zoom, cfg['pad_value'])
         shown = (p['frame'] == k) & (p['conf'] >= thr)
-        missed = (g['frame'] == k) & (g['conf'] < thr)
-        layers = ((p['box'][shown & p['tp']], GREEN), (p['box'][shown & ~p['tp']], RED),
-                  (g['box'][missed], YELLOW))
-        for boxes, color in layers:
-            for box in boxes:
-                cv2.polylines(image, [corners(box).round().astype(np.int32)], True, color, 2)
+        alarms = p['box'][shown & ~p['tp']]
+        for box in g['box'][(g['frame'] == k) & (g['conf'] < thr)]:
+            draw(image, box, ORANGE if any(overlap(box, a) > 0 for a in alarms) else YELLOW)
+        for box in p['box'][shown & p['tp']]:
+            draw(image, box, GREEN)
+        for box in alarms:
+            draw(image, box, RED)
+        for n, (text, color) in enumerate(LEGEND):
+            y = 30 + 30 * n
+            cv2.rectangle(image, (10, y - 20), (230, y + 8), (0, 0, 0), -1)
+            cv2.putText(image, text, (16, y), cv2.FONT_HERSHEY_SIMPLEX, 0.7, color, 2)
         cv2.imwrite(str(folder / Path(frames[k]['path']).name), image)
 
 
 def evaluate_version(name: str, zoom: float, model, frames: list[dict], fps: float,
-                     choice: dict, config: dict, device) -> dict:
-    cfg, dist = config['evaluate'], config['distance']
+                     weights: Path, config: dict, device) -> dict:
+    cfg, dist = eval_settings(config), config['distance']
     size = cv2.imread(str(frames[0]['path'])).shape[1::-1]
     size = tuple(round(v * frames[0]['scale']) for v in size)
     if zoom != 1:
         frames = [zoom_out(f, zoom, size) for f in frames]
     print(f'{name}: {len(frames)} frames at {size[0]}x{size[1]}, zoom {zoom}', flush=True)
-    preds, ms = run_model(model, frames, zoom, choice['infer'], cfg, device)
+    preds, ms = run_model(model, frames, zoom, config, device)
 
     focal = focal_length_px(size[0], size[1], dist['hfov_deg'])
-    sc = metrics.score(frames, preds, focal, dist['car_length_m'], dist['bands_m'], cfg['iou'])
-    thr = choice['threshold']
+    sc, sc_ap = (metrics.score(frames, preds, focal, dist['car_length_m'], dist['bands_m'], iou)
+                 for iou in (cfg['match_iou'], cfg['ap_iou']))
+    thr = settings(config)['threshold']
     labels = [f'{low}-{high}' for low, high in dist['bands_m']]
     result = {
         'version': name, 'zoom': zoom, 'frames': len(frames), 'fps': fps, 'threshold': thr,
-        'bands': {b or 'all': metrics.at_threshold(sc, b, thr, fps) for b in [None, *labels]},
+        'match_iou': cfg['match_iou'], 'ap_iou': cfg['ap_iou'],
+        'bands': {b or 'all': metrics.band_metrics(sc, sc_ap, b, thr, fps) for b in [None, *labels]},
         'first_detection': {b: metrics.first_detection(sc, b, thr, fps) for b in labels},
         'by_distance': metrics.by_distance(sc, thr, cfg['distance_bin_m'], dist['bands_m'][-1][1]),
-        'efficiency': efficiency(model, Path(choice['weights']), choice['infer'], cfg, size, ms,
-                                 device)}
+        'efficiency': efficiency(model, weights, settings(config), size, ms, device)}
 
     folder = Path(cfg['results_dir']) / name
     folder.mkdir(parents=True, exist_ok=True)
     (folder / 'metrics.json').write_text(json.dumps(result, indent=2))
-    plot_pr(sc, labels, folder / 'pr_curve.png', f'{name}: precision-recall')
+    plot_pr(sc_ap, labels, folder / 'pr_curve.png', f'{name}: precision-recall, iou {cfg["ap_iou"]}')
     plot_distance(result['by_distance'], folder / 'detection_by_distance.png',
                   f'{name}: detection rate at threshold {thr:.2f}')
     draw_examples(sc, frames, zoom, thr, cfg, folder / 'examples')
@@ -243,9 +225,12 @@ def summary(results: list[dict]) -> str:
     def f(v, d=3):
         return 'n/a' if v != v else f'{v:.{d}f}'
 
+    r0 = results[0]
     lines = ['# eval results', '',
-             f'threshold {results[0]["threshold"]:.2f}, rotated iou 0.5, vehicles beyond '
-             '400 m ignored. distance from box length (car 4.5 m, hfov 70 deg).', '',
+             f'threshold {r0["threshold"]:.2f}. a vehicle counts as found at rotated iou '
+             f'{r0["match_iou"]} (detection rate, precision, false alarms, first detection); '
+             f'ap at iou {r0["ap_iou"]}. vehicles beyond 400 m ignored. distance from box length '
+             '(car 4.5 m, hfov 70 deg).', '',
              '## performance', '',
              '| version | band | gt boxes | detection rate | precision | false alarms/min | '
              'ap50 | first detection median, s | tracks never detected |',
@@ -276,15 +261,14 @@ def summary(results: list[dict]) -> str:
 def evaluate_all(config: dict, weights: Path, device: str = '0') -> Path:
     from ultralytics import YOLO
 
-    cfg = config['evaluate']
-    choice = json.loads(Path(cfg['choice']).read_text()) | {'weights': str(weights)}
+    cfg = eval_settings(config)
     if not weights.is_file():
         raise FileNotFoundError(f'weights not found: {weights}')
     device = 'cpu' if device == 'cpu' else int(device)
     frames, fps = load_frames(config)
     model = YOLO(str(weights))
-    results = [evaluate_version('original', 1.0, model, frames, fps, choice, config, device),
-               evaluate_version('zoomed', cfg['zoom'], model, frames, fps, choice, config, device)]
+    results = [evaluate_version('original', 1.0, model, frames, fps, weights, config, device),
+               evaluate_version('zoomed', cfg['zoom'], model, frames, fps, weights, config, device)]
     out = Path(cfg['results_dir']) / 'summary.md'
     out.write_text(summary(results))
     return out

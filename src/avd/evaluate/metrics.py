@@ -1,8 +1,12 @@
 '''matching of predictions to ground truth, and the metrics per distance band.
 
 same rules as the cross-validation in notebooks/experiments.ipynb: greedy matching by
-confidence at rotated iou 0.5, vehicles beyond the last band are ignored (neither a miss
+confidence at a rotated iou threshold, vehicles beyond the last band are ignored (neither a miss
 nor a false alarm), and every prediction belongs to the band of its own length.
+
+detection rate, precision, false alarms and time to first detection use a looser iou (0.3 in the
+config) than map (0.5): for 10-60 px rotated boxes a few pixels or degrees off already drop the iou
+below 0.5 although the vehicle was found. so a frame is scored twice, once per iou.
 '''
 import numpy as np
 
@@ -95,8 +99,23 @@ def at_threshold(sc: dict, band: str | None, thr: float, fps: float) -> dict:
             'detection_rate': found / n_gt if n_gt else float('nan'),
             'predictions': tp + fa,
             'precision': tp / (tp + fa) if tp + fa else float('nan'),
-            'false_alarms': fa, 'false_alarms_per_min': fa / minutes,
-            'ap50': ap50(sc, band)}
+            'false_alarms': fa, 'false_alarms_per_min': fa / minutes}
+
+
+def band_metrics(sc: dict, sc_ap: dict, band: str | None, thr: float, fps: float) -> dict:
+    '''detection metrics from the scoring at the match iou, ap from the scoring at the ap iou.'''
+    return at_threshold(sc, band, thr, fps) | {'ap50': ap50(sc_ap, band)}
+
+
+def best_threshold(sc: dict, lowest: float) -> float:
+    '''confidence threshold with the best f1 over all bands, on a 0.01 grid from lowest up.'''
+    grid = np.round(np.arange(lowest, 0.96, 0.01), 2)
+    f1 = []
+    for t in grid:
+        m = at_threshold(sc, None, t, 1.0)
+        p, r = m['precision'], m['detection_rate']
+        f1.append(2 * p * r / (p + r) if p > 0 and r > 0 else 0.0)
+    return float(grid[int(np.argmax(f1))])
 
 
 def first_detection(sc: dict, band: str, thr: float, fps: float) -> dict:
